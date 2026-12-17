@@ -1,0 +1,1698 @@
+{
+  "version": "1.0.0",
+  "r2_base_url": "https://pub-your-bucket.r2.dev/audio",
+  "shlokas": [
+    {
+      "order_index": 1,
+      "chapter": 1,
+      "verse": 1,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "धर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय॥",
+      "en": {
+        "meaning": "King Dhritarashtra asks Sanjaya: Assembled on the sacred battlefield of Kurukshetra, eager to fight, what did my sons and the sons of Pandu do?",
+        "life_lesson": "Notice the subtle trap hidden in Dhritarashtra's very first words. Even though the Pandavas are his late brother's children, he divides the world into 'my sons' and 'Pandu's sons.' Blind emotional attachment quietly destroys fairness. In daily life, whether at work, in business, or inside a family, strong bias clouds our judgment. When we care only about 'our side' winning, we ignore truth, justify wrong actions, and create avoidable conflict. Before making any major decision today, pause and ask yourself honestly: am I choosing what is truly right, or am I simply protecting my personal bias?",
+        "vocab": {
+          "word": "Bias",
+          "pronunciation": "BAI-uhs",
+          "meaning_mr": "पक्षपात / कल",
+          "meaning_hi": "पक्षपात / भेदभाव"
+        }
+      },
+      "mr": {
+        "meaning": "राजा धृतराष्ट्र संजयाला विचारतात: धर्मभूमी कुरुक्षेत्रावर युद्धाच्या इच्छेने एकत्र जमलेल्या माझ्या आणि पांडवांच्या पुत्रांनी नेमके काय केले?",
+        "life_lesson": "धृतराष्ट्राच्या या पहिल्याच वाक्यात एक मोठा मानवी दोष दडलेला आहे. पांडव हे त्यांच्याच भावाची मुले असूनही ते 'माझे पुत्र' आणि 'पांडवांचे पुत्र' असा स्पष्ट भेद करतात. अतिशय मोह आणि पक्षपात माणसाची न्यायबुद्धी नष्ट करतो. आपल्या दैनंदिन आयुष्यात, ऑफिसमध्ये किंवा कुटुंबात जेव्हा आपण फक्त 'आपल्या बाजूचा' विचार करतो, तेव्हा आपण सत्याकडे दुर्लक्ष करतो आणि चुकीच्या गोष्टींचे समर्थन करू लागतो. त्यामुळेच मोठे वाद निर्माण होतात. आज कोणताही महत्त्वाचा निर्णय घेण्यापूर्वी स्वतःला नक्की विचारा की आपण सत्याची बाजू घेत आहोत की फक्त पक्षपात करत आहोत."
+      },
+      "hi": {
+        "meaning": "राजा धृतराष्ट्र संजय से पूछते हैं: धर्मभूमि कुरुक्षेत्र में युद्ध की इच्छा से एकत्र हुए मेरे और पांडु के पुत्रों ने क्या किया?",
+        "life_lesson": "धृतराष्ट्र के इस पहले ही प्रश्न में एक बहुत बड़ी मानवीय कमजोरी छिपी है। पांडव उनके अपने भाई के पुत्र थे, फिर भी वे 'मेरे पुत्र' और 'पांडु के पुत्र' कहकर भेदभाव करते हैं। अंधा मोह इंसान की सही और गलत पहचानने की शक्ति छीन लेता है। हमारे जीवन, परिवार या कार्यक्षेत्र में जब हम केवल 'अपनों' का पक्ष लेने लगते हैं, तो अनजाने में अन्याय का साथ देने लगते हैं। यही पक्षपात बड़े विवादों की जड़ बनता है। आज कोई भी फैसला लेने से पहले खुद से पूछें कि आप सच का साथ दे रहे हैं या केवल अपने स्वार्थ और मोह का।"
+      },
+      "audio": {
+        "en": "1_1_en.ogg",
+        "mr": "1_1_mr.ogg",
+        "hi": "1_1_hi.ogg"
+      }
+    },
+    {
+      "order_index": 2,
+      "chapter": 1,
+      "verse": 2,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "सञ्जय उवाच।\nदृष्ट्वा तु पाण्डवानीकं व्यूढं दुर्योधनस्तदा।\nआचार्यमुपसङ्गम्य राजा वचनमब्रवीत्॥",
+      "en": {
+        "meaning": "Sanjaya said: Seeing the Pandava army arranged in battle formation, King Duryodhana immediately approached his teacher Dronacharya and spoke these words.",
+        "life_lesson": "Look closely at Duryodhana's body language here. Even though he calls himself the supreme ruler, the moment he sees the disciplined Pandava formation, fear hits him. Instead of standing firm with confidence, he rushes to his teacher Dronacharya for reassurance. In real life, people who build success on shortcuts or arrogance often panic the moment they face disciplined competition. True confidence never comes from a title or loud ego—it comes from honest preparation and integrity. When pressure rises in your career or exams, stay calm, face reality squarely, and rely on solid preparation rather than panic.",
+        "vocab": {
+          "word": "Reassurance",
+          "pronunciation": "ree-uh-SHOOR-uhns",
+          "meaning_mr": "आधार / धीर",
+          "meaning_hi": "आश्वासन / तसल्ली"
+        }
+      },
+      "mr": {
+        "meaning": "संजय म्हणतात: पांडवांचे शिस्तबद्ध सैन्य युद्धासाठी सज्ज झालेले पाहून राजा दुर्योधन लगेचच आपले गुरू द्रोणाचार्य यांच्याजवळ गेला आणि बोलू लागला.",
+        "life_lesson": "येथे दुर्योधनाची मानसिक स्थिती समजून घेण्यासारखी आहे. स्वतःला मोठा राजा समजणारा दुर्योधन पांडवांची मजबूत व्यूहरचना पाहताच आतून घाबरतो. आत्मविश्वासाने उभे राहण्याऐवजी तो मानसिक आधार मिळवण्यासाठी घाईघाईने गुरू द्रोणाचार्यांकडे धाव घेतो. आपल्या आयुष्यातही जे लोक अहंकार किंवा शॉर्टकटच्या जोरावर पुढे जातात, ते समोर शिस्तबद्ध आव्हान येताच गडबडून जातात. खरा आत्मविश्वास मोठ्या पदावरून येत नाही, तर प्रामाणिक मेहनतीतून येतो. कठीण प्रसंगी घाबरून जाण्यापेक्षा शांत राहा आणि आपल्या तयारीवर विश्वास ठेवा."
+      },
+      "hi": {
+        "meaning": "संजय बोले: पांडवों की सेना को युद्ध के लिए सुसज्जित खड़ा देखकर राजा दुर्योधन तुरंत अपने गुरु द्रोणाचार्य के पास गया और ये वचन कहने लगा।",
+        "life_lesson": "यहाँ दुर्योधन के मन का डर साफ दिखाई देता है। खुद को सर्वशक्तिमान राजा मानने वाला दुर्योधन पांडवों की मजबूत व्यूहरचना देखते ही भीतर से घबरा जाता है। आत्मविश्वास के साथ खड़े रहने के बजाय वह सहारा खोजने के लिए तुरंत गुरु द्रोणाचार्य के पास दौड़ता है। जीवन में भी जो लोग अहंकार या गलत रास्तों से आगे बढ़ते हैं, वे असली चुनौती सामने आते ही बेचैन हो जाते हैं। सच्चा आत्मविश्वास पद से नहीं, बल्कि ईमानदारी और सही तैयारी से आता है। दबाव के समय घबराएं नहीं, शांत रहकर परिस्थिति का सामना करें।"
+      },
+      "audio": {
+        "en": "1_2_en.ogg",
+        "mr": "1_2_mr.ogg",
+        "hi": "1_2_hi.ogg"
+      }
+    },
+    {
+      "order_index": 3,
+      "chapter": 1,
+      "verse": 3,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "पश्यैतां पाण्डुपुत्राणामाचार्य महतीं चमूम्।\nव्यूढां द्रुपदपुत्रेण तव शिष्येण धीमता॥",
+      "en": {
+        "meaning": "Behold, O Teacher, this mighty army of the sons of Pandu, arrayed in battle formation by your own intelligent disciple, Dhrishtadyumna, the son of Drupada.",
+        "life_lesson": "Duryodhana is subtly poking Dronacharya's ego here. Dhrishtadyumna was born to defeat Drona, yet Drona generously taught him military strategy anyway—and now that exact knowledge stands against Drona's side. Duryodhana reminds his teacher of this painful irony to provoke his anger. In life, manipulative people often poke at your past mistakes or unappreciated kindness to control your emotions. Never let someone else's clever words trigger your anger or make you act impulsively. Stay emotionally steady, keep a clear head, and never hand control of your temper to anyone else.",
+        "vocab": {
+          "word": "Provoke",
+          "pronunciation": "pruh-VOHK",
+          "meaning_mr": "भडकवणे / चिथावणी देणे",
+          "meaning_hi": "भड़काना / उकसाना"
+        }
+      },
+      "mr": {
+        "meaning": "हे आचार्या, द्रुपदपुत्र आणि तुमचाच बुद्धिमान शिष्य धृष्टद्युम्न याने रचलेली ही पांडवांची विशाल सेना पाहा.",
+        "life_lesson": "दुर्योधन येथे अत्यंत चतुराईने गुरू द्रोणाचार्यांचा स्वाभिमान डिवचण्याचा प्रयत्न करत आहे. ज्या धृष्टद्युम्नाचा जन्म द्रोणाचार्यांचा वध करण्यासाठी झाला होता, त्यालाच द्रोणांनी मोठ्या मनाने युद्धविद्या शिकवली होती. आज तीच विद्या त्यांच्यासमोर उभी आहे, याची आठवण करून देऊन दुर्योधन गुरूंना राग आणू पाहतो. आपल्या आयुष्यातही स्वार्थी लोक जुन्या गोष्टी उकरून काढतात जेणेकरून आपल्याला राग यावा आणि आपण त्यांच्या इशाऱ्यावर नाचावे. कोणाच्याही भडकवण्याला बळी पडून घाईघाईत निर्णय घेऊ नका; स्वतःच्या भावनांवर ताबा ठेवणे हीच खरी ताकद आहे."
+      },
+      "hi": {
+        "meaning": "हे आचार्य, द्रुपद के पुत्र और आपके ही बुद्धिमान शिष्य धृष्टद्युम्न द्वारा व्यूहरचना में सजाई गई पांडवों की इस विशाल सेना को देखिए।",
+        "life_lesson": "दुर्योधन यहाँ बड़ी चालाकी से गुरु द्रोणाचार्य के अहंकार को भड़काने की कोशिश कर रहा है। जिस धृष्टद्युम्न का जन्म ही द्रोण के वध के लिए हुआ था, उसे द्रोणाचार्य ने उदारता से युद्धकला सिखाई थी। आज वही ज्ञान उनके खिलाफ खड़ा है, यह याद दिलाकर दुर्योधन गुरु को क्रोधित करना चाहता है। जीवन में भी चालाक लोग हमारी पुरानी गलतियों या दरियादिली का ताना मारकर हमें उकसाते हैं, ताकि हम गुस्से में आकर उनके हिसाब से काम करें। किसी के भड़काने में न आएं और अपने क्रोध पर हमेशा नियंत्रण रखें।"
+      },
+      "audio": {
+        "en": "1_3_en.ogg",
+        "mr": "1_3_mr.ogg",
+        "hi": "1_3_hi.ogg"
+      }
+    },
+    {
+      "order_index": 4,
+      "chapter": 1,
+      "verse": 4,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अत्र शूरा महेष्वासा भीमार्जुनसमा युधि।\nयुयुधानो विराटश्च द्रुपदश्च महारथः॥",
+      "en": {
+        "meaning": "In this army are heroic, mighty archers equal in battle to Bhima and Arjuna—such as Yuyudhana, King Virata, and the great warrior Drupada.",
+        "life_lesson": "Notice how Duryodhana measures every rival warrior against Bhima and Arjuna. Even when trying to sound brave, his mind stays fixed on the exact people he fears most. In life, constantly obsessing over your competitors drains your energy and weakens your focus. Knowing your competition is smart, but letting fear of them dominate your thoughts paralyzes your own growth. Shift your focus from how strong others look to how sharp your own skills are. When you invest your energy into daily self-improvement, no competitor's strength can intimidate you.",
+        "vocab": {
+          "word": "Intimidate",
+          "pronunciation": "in-TIM-uh-dayt",
+          "meaning_mr": "घाबरवणे / दडपण आणणे",
+          "meaning_hi": "डराना / भयभीत करना"
+        }
+      },
+      "mr": {
+        "meaning": "या सैन्यात भीम आणि अर्जुनासारखे महापराक्रमी धनुर्धर आहेत—जसे की युयुधान, राजा विराट आणि महारथी द्रुपद.",
+        "life_lesson": "दुर्योधन प्रत्येक शत्रू योद्ध्याची तुलना भीम आणि अर्जुनाशी करत आहे. यावरून हे स्पष्ट होते की त्याच्या मनात या दोघांची किती मोठी भीती बसलेली आहे. आपल्या आयुष्यातही आपण सतत इतरांशी किंवा स्पर्धकांशी तुलना करत राहिलो, तर आपली स्वतःची ऊर्जा संपून जाते. स्पर्धकांची ताकद ओळखणे चांगले असते, पण त्यांची सतत भीती बाळगल्याने आपली प्रगती थांबते. इतरांकडे किती ताकद आहे याचा विचार करण्यापेक्षा स्वतःचे कौशल्य रोज अधिक धारदार करण्यावर लक्ष द्या."
+      },
+      "hi": {
+        "meaning": "इस सेना में भीम और अर्जुन के समान पराक्रमी और महान धनुर्धर हैं—जैसे युयुधान, राजा विराट और महारथी द्रुपद।",
+        "life_lesson": "दुर्योधन हर विरोधी योद्धा की तुलना भीम और अर्जुन से कर रहा है। इससे साफ पता चलता है कि उसके मन में इन दोनों का कितना गहरा डर बैठा हुआ है। जीवन में भी जब हम हर समय अपने प्रतिस्पर्धियों की ताकत गिनते रहते हैं, तो हमारी अपनी ऊर्जा कम होने लगती है। सामने वाले की क्षमता को समझना जरूरी है, लेकिन उसके डर को अपने दिमाग पर हावी मत होने दीजिए। दूसरों की ताकत से घबराने के बजाय अपनी योग्यता और मेहनत को बढ़ाने पर ध्यान केंद्रित करें।"
+      },
+      "audio": {
+        "en": "1_4_en.ogg",
+        "mr": "1_4_mr.ogg",
+        "hi": "1_4_hi.ogg"
+      }
+    },
+    {
+      "order_index": 5,
+      "chapter": 1,
+      "verse": 5,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "धृष्टकेतुश्चेकितानः काशिराजश्च वीर्यवान्।\nपुरुजित्कुन्तिभोजश्च शैब्यश्च नरपुङ्गवः॥",
+      "en": {
+        "meaning": "There are also Dhrishtaketu, Chekitana, the valiant King of Kashi, Purujit, Kuntibhoja, and Shaibya, the finest among men.",
+        "life_lesson": "Look at the caliber of leaders standing beside the Pandavas: respected, honorable rulers like Kuntibhoja, Shaibya, and the King of Kashi. None of them were forced or bribed to join—they stood with the Pandavas out of genuine respect for their character and fairness. This teaches a timeless rule about relationships and leadership: your character determines the quality of people who stand by you during hard times. If you treat people with honesty and respect when things are easy, loyal and honorable allies will naturally stand beside you when life tests you.",
+        "vocab": {
+          "word": "Caliber",
+          "pronunciation": "KAL-uh-ber",
+          "meaning_mr": "दर्जा / पात्रता",
+          "meaning_hi": "योग्यता / स्तर"
+        }
+      },
+      "mr": {
+        "meaning": "तसेच धृष्टकेतु, चेकितान, पराक्रमी काशीराज, पुरुजित, कुंतिभोज आणि पुरुषांमध्ये श्रेष्ठ असलेला शैब्य हेदेखील येथे आहेत.",
+        "life_lesson": "पांडवांच्या बाजूने उभ्या असलेल्या या राजांची नावे पाहा—कुंतिभोज, शैब्य आणि काशीराज हे सर्व अत्यंत चारित्र्यवान आणि आदरणीय राजे होते. कोणीही पैशाच्या किंवा सत्तेच्या लोभाने पांडवांसोबत आले नव्हते, तर पांडवांच्या प्रामाणिकपणावर आणि चांगल्या स्वभावावर विश्वास ठेवून ते सोबत उभे होते. यातून एक महत्त्वाचा धडा मिळतो की आपले चारित्र्यच ठरवते की कठीण काळात आपल्या पाठीशी कसे लोक उभे राहतील. चांगल्या काळात लोकांशी प्रामाणिक राहिलात, तर संकटात विश्वासू माणसे नक्कीच साथ देतात."
+      },
+      "hi": {
+        "meaning": "इनके अलावा धृष्टकेतु, चेकितान, पराक्रमी काशीराज, पुरुजित, कुंतिभोज और मनुष्यों में श्रेष्ठ शैब्य भी इस सेना में खड़े हैं।",
+        "life_lesson": "पांडवों के साथ खड़े इन राजाओं के नाम देखिए—कुंतिभोज, शैब्य और काशीराज जैसे सभी सम्माननीय और चरित्रवान शासक उनके पक्ष में हैं। इनमें से कोई भी लालच या दबाव में नहीं आया था, बल्कि पांडवों की ईमानदारी और धर्मनिष्ठा के कारण उनके साथ खड़ा था। यह श्लोक हमें सिखाता है कि हमारा स्वभाव और चरित्र ही तय करता है कि कठिन समय में कैसे लोग हमारा साथ देंगे। यदि आप अच्छे समय में लोगों से सच्चा व्यवहार रखते हैं, तो संकट में विश्वसनीय साथी अवश्य साथ खड़े होते हैं।"
+      },
+      "audio": {
+        "en": "1_5_en.ogg",
+        "mr": "1_5_mr.ogg",
+        "hi": "1_5_hi.ogg"
+      }
+    },
+    {
+      "order_index": 6,
+      "chapter": 1,
+      "verse": 6,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "युधामन्युश्च विक्रान्त उत्तमौजाश्च वीर्यवान्।\nसौभद्रो द्रौपदेयाश्च सर्व एव महारथाः॥",
+      "en": {
+        "meaning": "There are the courageous Yudhamanyu, the powerful Uttamauja, Subhadra's son Abhimanyu, and the five sons of Draupadi—all of them great chariot warriors.",
+        "life_lesson": "Alongside veteran kings, Duryodhana notices the next generation: young Abhimanyu and the five sons of Draupadi, standing ready as full-fledged maharathis. They grew up watching their parents endure exile with dignity, and that discipline shaped them into fearless leaders. In any family, team, or organization, young people learn far more from what they see you do than from what you lecture them about. When you model courage, patience, and hard work in your own life, you naturally inspire the younger generation around you to rise to great heights.",
+        "vocab": {
+          "word": "Veteran",
+          "pronunciation": "VET-er-uhn",
+          "meaning_mr": "अनुभवी व्यक्ती",
+          "meaning_hi": "अनुभवी व्यक्ति"
+        }
+      },
+      "mr": {
+        "meaning": "तसेच पराक्रमी युधामन्यु, शक्तिशाली उत्तमौजा, सुभद्रेचा पुत्र अभिमन्यु आणि द्रौपदीचे पाचही पुत्र हे सर्वजण महारथी योद्धे आहेत.",
+        "life_lesson": "अनुभवी राजांसोबतच तरुण अभिमन्यु आणि द्रौपदीचे पाच पुत्रही पूर्ण ताकदीने रणांगणावर उभे आहेत. आपल्या आई-वडिलांनी वनवासातही धैर्य आणि स्वाभिमान कसा जपला, हे पाहून ही तरुण पिढी घडली होती. आपल्या कुटुंबात किंवा कामाच्या ठिकाणीही तरुण मुले उपदेश ऐकून नाही, तर मोठ्यांचे वागणे पाहून शिकतात. जेव्हा तुम्ही स्वतः कठीण प्रसंगी संयम, प्रामाणिकपणा आणि जिद्द दाखवता, तेव्हा तुमच्या पुढच्या पिढीलाही आपोआप मोठी उंची गाठण्याची प्रेरणा मिळते."
+      },
+      "hi": {
+        "meaning": "साथ ही पराक्रमी युधामन्यु, शक्तिशाली उत्तमौजा, सुभद्रा के पुत्र अभिमन्यु और द्रौपदी के पांचों पुत्र भी हैं—ये सभी महान महारथी योद्धा हैं।",
+        "life_lesson": "अनुभवी राजाओं के साथ युवा अभिमन्यु और द्रौपदी के पांचों पुत्र भी पूरे आत्मविश्वास के साथ युद्धभूमि में खड़े हैं। उन्होंने बचपन से देखा था कि उनके माता-पिता ने वनवास के कठिन समय में भी कैसे धैर्य और मर्यादा बनाए रखी। हमारे परिवार और समाज में भी नई पीढ़ी उपदेशों से कम, बल्कि बड़ों के आचरण को देखकर ज्यादा सीखती है। जब आप स्वयं कठिन परिस्थितियों में साहस और अनुशासन दिखाते हैं, तो आने वाली पीढ़ी भी अपने आप निडर और जिम्मेदार बनती है।"
+      },
+      "audio": {
+        "en": "1_6_en.ogg",
+        "mr": "1_6_mr.ogg",
+        "hi": "1_6_hi.ogg"
+      }
+    },
+    {
+      "order_index": 7,
+      "chapter": 1,
+      "verse": 7,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अस्माकं तु विशिष्टा ये तान्निबोध द्विजोत्तम।\nनायका मम सैन्यस्य संज्ञार्थं तान्ब्रवीमि ते॥",
+      "en": {
+        "meaning": "O best among the learned, now know those who are most distinguished on our side—the key commanders of my army, whom I name for your awareness.",
+        "life_lesson": "After listing the opposition, Duryodhana shifts gears and reminds himself and Dronacharya of his own key commanders. This shows an important habit for handling stressful moments: once you have assessed a problem or challenge, stop dwelling on it and take stock of your own strengths. In life, exams, or business, dwelling too long on obstacles creates helplessness. Instead, list your own skills, mentors, and resources clearly. Knowing what strengths you already hold in your corner restores clarity and prepares you to act decisively.",
+        "vocab": {
+          "word": "Distinguished",
+          "pronunciation": "dih-STING-gwisht",
+          "meaning_mr": "प्रतिष्ठित / श्रेष्ठ",
+          "meaning_hi": "विशिष्ट / प्रतिष्ठित"
+        }
+      },
+      "mr": {
+        "meaning": "हे द्विजोत्तमा, आता आपल्या बाजूचे जे विशेष आणि श्रेष्ठ सेनापती आहेत, त्यांनाही जाणून घ्या. तुमच्या माहितीसाठी मी माझ्या सैन्याच्या मुख्य नायकांची नावे सांगतो.",
+        "life_lesson": "विरोधकांची ताकद पाहिल्यानंतर दुर्योधन आता स्वतःच्या बाजूच्या मुख्य सेनापतींची यादी सांगू लागतो. कठीण प्रसंगी मनाला सावरण्याची ही एक महत्त्वाची पद्धत आहे—समोरील संकटाचा अंदाज घेतल्यानंतर त्यावरच अडकून न राहता आपल्याकडे कोणती ताकद आहे याचा आढावा घेणे गरजेचे असते. आयुष्यात, परीक्षेत किंवा व्यवसायात फक्त अडचणींचा विचार करत बसल्याने निराशा येते. त्याऐवजी स्वतःची कौशल्ये, अनुभव आणि मदतीचे हात कोणते आहेत याची जाणीव ठेवा; त्यातूनच पुढे जाण्याचा आत्मविश्वास मिळतो."
+      },
+      "hi": {
+        "meaning": "हे द्विजोत्तम, अब हमारे पक्ष के जो विशिष्ट और श्रेष्ठ सेनापति हैं, उन्हें भी जान लीजिए। आपकी जानकारी के लिए मैं अपनी सेना के मुख्य नायकों के नाम बताता हूँ।",
+        "life_lesson": "विपक्ष की ताकत गिनने के बाद दुर्योधन अब अपने पक्ष के मुख्य सेनापतियों को याद करता है। तनाव के समय खुद को संभालने का यह एक व्यावहारिक तरीका है—चुनौती का आकलन करने के बाद केवल समस्या पर अटकने के बजाय अपनी ताकत और संसाधनों को पहचानना जरूरी होता है। जीवन या करियर में केवल बाधाओं के बारे में सोचते रहने से घबराहट बढ़ती है। इसके बजाय अपनी योग्यताओं, अनुभव और सहयोगियों की सूची पर ध्यान दें; इससे तुरंत स्पष्टता और आत्मबल मिलता है।"
+      },
+      "audio": {
+        "en": "1_7_en.ogg",
+        "mr": "1_7_mr.ogg",
+        "hi": "1_7_hi.ogg"
+      }
+    },
+    {
+      "order_index": 8,
+      "chapter": 1,
+      "verse": 8,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "भवान्भीष्मश्च कर्णश्च कृपश्च समितिञ्जयः।\nअश्वत्थामा विकर्णश्च सौमदत्तिस्तथैव च॥",
+      "en": {
+        "meaning": "There is yourself, Bhishma, Karna, victorious Kripacharya, Ashwatthama, Vikarna, and Bhurishravas, the son of Somadatta.",
+        "life_lesson": "Look closely at one unexpected name in Duryodhana's list: Vikarna. Vikarna was Duryodhana's own brother who had openly opposed him in the royal court when Draupadi was humiliated—yet here he still stands beside his family in battle. In real life, people who respectfully disagree with you to stop you from making bad choices are often far more loyal than yes-men who flatter you. Never push away honest friends or teammates just because they tell you hard truths; they are often the ones who stand firm when crisis hits.",
+        "vocab": {
+          "word": "Dissent",
+          "pronunciation": "dih-SENT",
+          "meaning_mr": "मतभेद व्यक्त करणे",
+          "meaning_hi": "असहमति / मतभेद"
+        }
+      },
+      "mr": {
+        "meaning": "यात स्वतः आपण, भीष्म, कर्ण, युद्धविजयी कृपाचार्य, अश्वत्थामा, विकर्ण आणि सोमदत्ताचा पुत्र भूरिश्रवा यांचा समावेश आहे.",
+        "life_lesson": "दुर्योधनाच्या या यादीतील 'विकर्ण' हे नाव खूप महत्त्वाचे आहे. भर सभेत जेव्हा द्रौपदीचा अपमान होत होता, तेव्हा कौरवांमधून फक्त विकर्णानेच दुर्योधनाच्या चुकीच्या कृत्याचा उघड विरोध केला होता. तरीही आज संकटाच्या वेळी तो आपल्या भावाच्या बाजूने उभा आहे. आयुष्यात जे लोक आपली चूक तोंडावर दाखवतात, तेच आपले खरे हितचिंतक असतात. फक्त खोटी स्तुती करणाऱ्या लोकांपेक्षा प्रामाणिकपणे मतभेद व्यक्त करणाऱ्या मित्रांना आणि सहकाऱ्यांना नेहमी जपा."
+      },
+      "hi": {
+        "meaning": "इनमें स्वयं आप, भीष्म, कर्ण, संग्रामविजयी कृपाचार्य, अश्वत्थामा, विकर्ण और सोमदत्त के पुत्र भूरिश्रवा शामिल हैं।",
+        "life_lesson": "दुर्योधन की इस सूची में 'विकर्ण' का नाम बहुत कुछ सिखाता है। भरी सभा में जब द्रौपदी का अपमान हो रहा था, तब कौरवों में केवल विकर्ण ने ही दुर्योधन के गलत फैसले का खुलकर विरोध किया था। फिर भी आज संकट के समय वह परिवार के साथ खड़ा है। जीवन में भी जो लोग हमें गलत रास्ते पर जाने से रोकने के लिए सच बोलते हैं, वे चापलूसों से कहीं ज्यादा वफादार होते हैं। जो मित्र या सहकर्मी आपको कड़वा सच बताते हैं, उन्हें कभी खुद से दूर मत कीजिए।"
+      },
+      "audio": {
+        "en": "1_8_en.ogg",
+        "mr": "1_8_mr.ogg",
+        "hi": "1_8_hi.ogg"
+      }
+    },
+    {
+      "order_index": 9,
+      "chapter": 1,
+      "verse": 9,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अन्ये च बहवः शूरा मदर्थे त्यक्तजीविताः।\nनानाशस्त्रप्रहरणाः सर्वे युद्धविशारदाः॥",
+      "en": {
+        "meaning": "And there are many other heroes who are prepared to give up their lives for my sake, armed with various weapons and all highly skilled in warfare.",
+        "life_lesson": "Notice the phrase Duryodhana uses: 'for my sake.' While the Pandavas were fighting for justice and dharma, Duryodhana views everyone around him purely as tools existing to serve his personal ambition. When a leader, boss, or friend treats people as instruments for their own ego rather than valuing their well-being, loyalty becomes fragile. True leadership is never about asking how many people will sacrifice for you—it is about how sincerely you serve and protect the people who trust you.",
+        "vocab": {
+          "word": "Ambition",
+          "pronunciation": "am-BISH-uhn",
+          "meaning_mr": "महत्त्वाकांक्षा",
+          "meaning_hi": "महत्वाकांक्षा"
+        }
+      },
+      "mr": {
+        "meaning": "आणि याशिवाय इतरही अनेक शूरवीर आहेत, जे माझ्यासाठी प्राण त्यागण्यास तयार आहेत; ते विविध शस्त्रांनी सज्ज आणि युद्धकलेत अत्यंत निपुण आहेत.",
+        "life_lesson": "दुर्योधनाच्या शब्दांकडे लक्ष द्या—तो म्हणतो 'माझ्यासाठी प्राण त्यागण्यास तयार आहेत.' पांडव धर्म आणि न्यायासाठी लढत होते, तर दुर्योधनाला सर्वजण फक्त त्याच्या स्वतःच्या स्वार्थासाठी आणि सत्तेसाठी वापरण्याची साधने वाटतात. जेव्हा एखादा नेता, बॉस किंवा व्यक्ती इतरांच्या हिताचा विचार न करता फक्त स्वतःच्या महत्त्वाकांक्षेसाठी लोकांचा वापर करते, तेव्हा ती नाती पोकळ ठरतात. खरे नेतृत्व इतरांकडून त्याग करून घेण्यात नसते, तर आपल्यावर विश्वास ठेवणाऱ्या लोकांचे रक्षण करण्यात असते."
+      },
+      "hi": {
+        "meaning": "इनके अतिरिक्त और भी अनेक शूरवीर हैं जो मेरे लिए अपने प्राण त्यागने को तैयार हैं; वे अनेक प्रकार के शस्त्रों से सुसज्जित और युद्धकला में निपुण हैं।",
+        "life_lesson": "दुर्योधन के शब्दों पर ध्यान दीजिए—वह कहता है 'मेरे लिए प्राण त्यागने को तैयार हैं।' पांडव धर्म और न्याय के लिए लड़ रहे थे, जबकि दुर्योधन हर व्यक्ति को केवल अपनी महत्वाकांक्षा पूरी करने का साधन समझता है। जब कोई नेता, अधिकारी या मित्र दूसरों की भलाई सोचे बिना केवल अपने स्वार्थ के लिए लोगों का उपयोग करता है, तो उसका आधार कमजोर हो जाता है। सच्चा नेतृत्व दूसरों से बलिदान लेने में नहीं, बल्कि अपने साथियों की रक्षा और सेवा करने में है।"
+      },
+      "audio": {
+        "en": "1_9_en.ogg",
+        "mr": "1_9_mr.ogg",
+        "hi": "1_9_hi.ogg"
+      }
+    },
+    {
+      "order_index": 10,
+      "chapter": 1,
+      "verse": 10,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अपर्याप्तं तदस्माकं बलं भीष्माभिरक्षितम्।\nपर्याप्तं त्विदमेतेषां बलं भीमाभिरक्षितम्॥",
+      "en": {
+        "meaning": "Our army, protected by Bhishma, feels insufficient, whereas their army, protected by Bhima, seems well-equipped and sufficient.",
+        "life_lesson": "Even though Duryodhana's army was significantly larger than the Pandavas' army, his inner guilt makes his own massive strength feel 'insufficient.' Why? Because Bhishma was fighting out of duty despite his heart blessing the Pandavas, whereas Bhima was fighting with total passion and moral clarity. In life, numbers, money, or big titles mean very little if your heart is divided or your conscience is guilty. Focused energy backed by a clear conscience always outweighs massive resources backed by doubt.",
+        "vocab": {
+          "word": "Conscience",
+          "pronunciation": "KON-shuhns",
+          "meaning_mr": "सद्सद्विवेकबुद्धी",
+          "meaning_hi": "अंतरात्मा / विवेक"
+        }
+      },
+      "mr": {
+        "meaning": "भीष्मांच्या संरक्षणाखाली असलेले आपले सैन्य अपुरे वाटत आहे, तर भीमाच्या संरक्षणाखाली असलेले त्यांचे सैन्य पूर्णपणे समर्थ आणि पुरेसे वाटत आहे.",
+        "life_lesson": "कौरवांचे सैन्य पांडवांपेक्षा संख्येने खूप मोठे असूनही दुर्योधनाला ते 'अपुरे' का वाटते? कारण आतून त्याला आपल्या अन्यायाची जाणीव आहे. भीष्म केवळ कर्तव्याखातर कौरवांकडून लढत होते, तर भीम पूर्ण निष्ठेने आणि न्यायाच्या बाजूने लढत होता. आपल्या आयुष्यातही जर मन साशंक असेल किंवा आपण चुकीच्या मार्गावर असू, तर कितीही पैसा, पद किंवा साधने असली तरी ती अपुरीच वाटतात. स्वच्छ मन आणि स्पष्ट ध्येय असलेली छोटी ताकदही मोठ्या साधनांपेक्षा नेहमीच भारी ठरते."
+      },
+      "hi": {
+        "meaning": "भीष्म द्वारा सुरक्षित हमारी सेना अपर्याप्त लग रही है, जबकि भीम द्वारा सुरक्षित इनकी सेना पूरी तरह समर्थ और पर्याप्त दिखाई दे रही है।",
+        "life_lesson": "कौरवों की सेना संख्या में पांडवों से कहीं बड़ी थी, फिर भी दुर्योधन को अपनी शक्ति 'अपर्याप्त' क्यों लग रही है? क्योंकि भीतर ही भीतर उसे अपने अन्याय का डर सता रहा है। भीष्म केवल वचन से बंधे होने के कारण लड़ रहे थे, जबकि भीम पूरे संकल्प और सत्य के साथ खड़ा था। जीवन में भी यदि आपका मन साफ नहीं है, तो बड़ी से बड़ी डिग्री, धन या पद भी आपको सुरक्षित महसूस नहीं करा सकते। स्पष्ट लक्ष्य और सच्ची निष्ठा के साथ की गई थोड़ी मेहनत भी भारी संसाधनों पर भारी पड़ती है।"
+      },
+      "audio": {
+        "en": "1_10_en.ogg",
+        "mr": "1_10_mr.ogg",
+        "hi": "1_10_hi.ogg"
+      }
+    },
+    {
+      "order_index": 11,
+      "chapter": 1,
+      "verse": 11,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अयनेषु च सर्वेषु यथाभागमवस्थिताः।\nभीष्ममेवाभिरक्षन्तु भवन्तः सर्व एव हि॥",
+      "en": {
+        "meaning": "Therefore, all of you, stationed in your respective divisions at every strategic entrance, must protect Grandfather Bhishma alone from all sides.",
+        "life_lesson": "Notice how Duryodhana tells every warrior to focus on protecting Bhishma. He knew that if Bhishma fell, the entire army would collapse—and he also wanted to flatter Bhishma so the elder warrior would fight wholeheartedly. This highlights a core teamwork lesson: every project, family, or company has one or two foundational pillars holding everything together. If you neglect your core strengths or take your strongest teammates for granted, the whole structure weakens. Identify what truly anchors your life and protect it with steady focus.",
+        "vocab": {
+          "word": "Foundational",
+          "pronunciation": "fown-DAY-shuh-nuhl",
+          "meaning_mr": "पायाभूत / मुख्य आधार",
+          "meaning_hi": "आधारभूत / बुनियादी"
+        }
+      },
+      "mr": {
+        "meaning": "म्हणूनच आपण सर्वांनी आपापल्या मोक्याच्या जागी व्यवस्थित उभे राहून सर्व बाजूंनी केवळ पितामह भीष्मांचेच रक्षण करावे.",
+        "life_lesson": "दुर्योधनाला हे पक्के ठाऊक होते की जर पितामह भीष्म पडले, तर संपूर्ण कौरव सेना कोसळून जाईल. तसेच भीष्मांना महत्त्व देऊन त्यांचा उत्साह वाढवण्याचाही त्याचा हा प्रयत्न होता. आपल्या आयुष्यात, कुटुंबात किंवा कामाच्या ठिकाणीही एक-दोन मुख्य आधारस्तंभ असतात, ज्यांच्यावर संपूर्ण व्यवस्था टिकून असते. जर आपण आपल्या मुख्य ताकदीकडे दुर्लक्ष केले किंवा विश्वासू माणसांना गृहीत धरले, तर संपूर्ण रचना कमकुवत होते. तुमच्या आयुष्याचा खरा आधार काय आहे ते ओळखा आणि त्याचे नेहमी रक्षण करा."
+      },
+      "hi": {
+        "meaning": "इसलिए आप सभी अपने-अपने मोर्चों पर व्यवस्थित रूप से स्थित रहते हुए सब ओर से केवल पितामह भीष्म की ही रक्षा करें।",
+        "life_lesson": "दुर्योधन अच्छी तरह जानता था कि यदि पितामह भीष्म गिर गए, तो पूरी सेना का मनोबल टूट जाएगा। साथ ही वह भीष्म को सम्मान देकर उन्हें पूरे मन से लड़ने के लिए प्रेरित करना चाहता था। हमारे जीवन, परिवार या कार्यक्षेत्र में भी कुछ मुख्य आधारस्तंभ होते हैं, जिन पर पूरी व्यवस्था टिकी होती है। यदि हम अपनी बुनियादी ताकत या सबसे भरोसेमंद साथियों की उपेक्षा करते हैं, तो पूरी इमारत कमजोर हो जाती है। अपने जीवन की असली ताकत को पहचानें और उसे संभाल कर रखें।"
+      },
+      "audio": {
+        "en": "1_11_en.ogg",
+        "mr": "1_11_mr.ogg",
+        "hi": "1_11_hi.ogg"
+      }
+    },
+    {
+      "order_index": 12,
+      "chapter": 1,
+      "verse": 12,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "तस्य सञ्जनयन्हर्षं कुरुवृद्धः पितामहः।\nसिंहनादं विनद्योच्चैः शङ्खं दध्मौ प्रतापवान्॥",
+      "en": {
+        "meaning": "Then, to bring joy to Duryodhana's anxious heart, the glorious grandsire Bhishma, the eldest of the Kurus, roared like a lion and blew his conch loudly.",
+        "life_lesson": "Bhishma immediately sensed Duryodhana's hidden anxiety. Without lecturing or embarrassing him in front of the soldiers, the elder warrior simply roared like a lion and blew his conch to lift everyone's spirits. That is what mature mentorship looks like in real life. When a younger teammate, friend, or family member is panicking before a big test, criticizing their fear only makes it worse. Stepping up calmly with steady energy restores courage across the entire room.",
+        "vocab": {
+          "word": "Grandsire",
+          "pronunciation": "GRAND-sy-er",
+          "meaning_mr": "पितामह / आजोबा",
+          "meaning_hi": "पितामह / दादाजी"
+        }
+      },
+      "mr": {
+        "meaning": "त्यावेळी दुर्योधनाच्या मनात आनंद आणि उत्साह निर्माण करण्यासाठी कुरुवंशातील ज्येष्ठ आणि पराक्रमी पितामह भीष्मांनी सिंहासारखी गर्जना करून आपला शंख जोरात फुंकला.",
+        "life_lesson": "दुर्योधनाच्या मनातील भीती पितामह भीष्मांनी लगेच ओळखली. सर्वांसमोर त्याला टोमणे मारण्याऐवजी किंवा त्याचा अपमान करण्याऐवजी, त्यांनी सिंहासारखी गर्जना करून शंख फुंकला आणि संपूर्ण सैन्यात उत्साह भरला. खऱ्या मार्गदर्शकाची किंवा मोठ्या माणसाची हीच ओळख असते. जेव्हा आपला एखादा तरुण सहकारी, मित्र किंवा घरातील सदस्य मोठ्या परीक्षेपूर्वी घाबरलेला असतो, तेव्हा त्याच्या भीतीवर टीका करू नका; त्याऐवजी शांतपणे त्याला धीर द्या."
+      },
+      "hi": {
+        "meaning": "तब दुर्योधन के मन में उत्साह उत्पन्न करने के लिए कुरुवंश के वृद्ध और प्रतापी पितामह भीष्म ने सिंह के समान गर्जना करके जोर से अपना शंख बजाया।",
+        "life_lesson": "पितामह भीष्म ने तुरंत समझ लिया कि दुर्योधन भीतर से घबराया हुआ है। सबके सामने उसे डांटने या शर्मिंदा करने के बजाय, उन्होंने सिंह जैसी गर्जना की और शंख बजाकर पूरी सेना का मनोबल बढ़ा दिया। एक परिपक्व मार्गदर्शक की यही पहचान होती है। जब आपका कोई छोटा साथी, मित्र या परिवार का सदस्य किसी बड़ी चुनौती से पहले डर रहा हो, तो उसकी कमजोरी पर ताना मत मारिए; बल्कि अपने शांत आत्मविश्वास से उसका साहस बढ़ाइए।"
+      },
+      "audio": {
+        "en": "1_12_en.ogg",
+        "mr": "1_12_mr.ogg",
+        "hi": "1_12_hi.ogg"
+      }
+    },
+    {
+      "order_index": 13,
+      "chapter": 1,
+      "verse": 13,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "ततः शङ्खाश्च भेर्यश्च पणवानकगोमुखाः।\nसहसैवाभ्यहन्यन्त स शब्दस्तुमुलोऽभवत्॥",
+      "en": {
+        "meaning": "Immediately after that, conches, kettledrums, tabors, drums, and war horns blared out all at once, creating a tremendous, tumultuous roar.",
+        "life_lesson": "Notice how one bold action by Bhishma triggered an immediate wave of sound across the entire army. Momentum works the exact same way in everyday life. Whether you are working in a team, studying with friends, or leading a family, energy is contagious. One person's hesitation spreads doubt, while one person's decisive courage sparks action in everyone nearby. Never wait for the whole crowd to move first—when you take the first bold step, the energy around you naturally follows.",
+        "vocab": {
+          "word": "Tumultuous",
+          "pronunciation": "too-MUHL-choo-uhs",
+          "meaning_mr": "प्रचंड गोंगाटमय / खळबळजनक",
+          "meaning_hi": "प्रचंड कोलाहलपूर्ण / गूंजता हुआ"
+        }
+      },
+      "mr": {
+        "meaning": "त्यानंतर लगेचच शंख, भेरी, पणव, आनक आणि गोमुख ही सर्व रणवाद्ये एकाच वेळी वाजू लागली आणि त्यांचा एकच प्रचंड मोठा आवाज झाला.",
+        "life_lesson": "पितामह भीष्मांच्या एका शंखनादाने संपूर्ण सैन्यात क्षणात चैतन्य पसरले. आपल्या दैनंदिन आयुष्यातही उत्साह आणि गती अशीच पसरत असते. मग तुम्ही ऑफिसमध्ये काम करत असाल, मित्रांसोबत अभ्यास करत असाल किंवा कुटुंबात असाल—ऊर्जा नेहमी संसर्गजन्य असते. एका व्यक्तीची भीती सर्वांना निराश करते, तर एका व्यक्तीचे धाडस सर्वांमध्ये नवीन जोम भरते. इतरांनी सुरुवात करण्याची वाट पाहण्यापेक्षा स्वतः पहिले ठोस पाऊल उचला; वातावरण आपोआप बदलू लागेल."
+      },
+      "hi": {
+        "meaning": "इसके तुरंत बाद शंख, नगाड़े, ढोल, मृदंग और रणसिंघे एक साथ बज उठे, जिससे अत्यंत प्रचंड और गूंजता हुआ शब्द उत्पन्न हुआ।",
+        "life_lesson": "भीष्म के एक शंखनाद ने पूरी सेना में तुरंत ऊर्जा का संचार कर दिया। हमारे जीवन में भी उत्साह और गति बिल्कुल इसी तरह फैलती है। चाहे आप किसी टीम में काम कर रहे हों, दोस्तों के साथ पढ़ाई कर रहे हों या परिवार में हों—ऊर्जा हमेशा संक्रामक होती है। एक व्यक्ति का संकोच सबको कमजोर करता है, जबकि एक व्यक्ति का साहस सबमें नई जान फूंक देता है। भीड़ के चलने का इंतजार मत कीजिए; आप पहला कदम बढ़ाइए, माहौल अपने आप बन जाएगा।"
+      },
+      "audio": {
+        "en": "1_13_en.ogg",
+        "mr": "1_13_mr.ogg",
+        "hi": "1_13_hi.ogg"
+      }
+    },
+    {
+      "order_index": 14,
+      "chapter": 1,
+      "verse": 14,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "ततः श्वेतैर्हयैर्युक्ते महति स्यन्दने स्थितौ।\nमाधवः पाण्डवश्चैव दिव्यौ शङ्खौ प्रदध्मतुः॥",
+      "en": {
+        "meaning": "Then, seated in a magnificent chariot yoked with white horses, Lord Krishna and Arjuna blew their celestial conches in response.",
+        "life_lesson": "Contrast the two sides carefully. The Kauravas made chaotic noise with dozens of drums to mask their nervousness, whereas Krishna and Arjuna responded with two clear, divine conches from a chariot guided by wisdom. In life, noisy show-off rarely beats calm clarity. When people around you create drama, panic, or loud distractions, you do not need to shout louder than them. Stay anchored to clear guidance, keep your mind steady, and let focused, purposeful action speak for you.",
+        "vocab": {
+          "word": "Celestial",
+          "pronunciation": "suh-LES-chuhl",
+          "meaning_mr": "दिव्य / अलौकिक",
+          "meaning_hi": "दिव्य / अलौकिक"
+        }
+      },
+      "mr": {
+        "meaning": "त्यानंतर पांढऱ्या शुभ्र घोड्यांनी जोडलेल्या भव्य रथात बसलेल्या भगवान श्रीकृष्ण आणि अर्जुनाने आपले दिव्य शंख फुंकले.",
+        "life_lesson": "येथे दोन्ही बाजूंचा फरक स्पष्ट दिसतो. कौरवांनी आपली भीती लपवण्यासाठी अनेक वाद्यांचा गोंगाट केला, तर श्रीकृष्ण आणि अर्जुनाने शांतपणे आणि आत्मविश्वासाने आपले दोन दिव्य शंख वाजवले. आपल्या आयुष्यातही पोकळ गोंगाटापेक्षा शांत स्पष्टता नेहमीच श्रेष्ठ ठरते. जेव्हा आसपासचे लोक घबराट, गोंधळ किंवा दिखावा करत असतात, तेव्हा त्यांच्यापेक्षा मोठ्याने ओरडण्याची गरज नसते. योग्य मार्गदर्शनावर विश्वास ठेवा आणि शांतपणे आपले काम करत राहा."
+      },
+      "hi": {
+        "meaning": "तब सफेद घोड़ों से जुते हुए विशाल और दिव्य रथ में विराजमान भगवान श्रीकृष्ण और अर्जुन ने अपने-अपने दिव्य शंख बजाए।",
+        "life_lesson": "यहाँ दोनों पक्षों का अंतर साफ झलकता है। कौरवों ने अपनी घबराहट छिपाने के लिए अनेक वाद्ययंत्रों का शोर मचाया, जबकि श्रीकृष्ण और अर्जुन ने शांत आत्मविश्वास के साथ अपने दो दिव्य शंख बजाए। जीवन में भी शोर-शराबे और दिखावे के मुकाबले शांत स्पष्टता हमेशा ज्यादा प्रभावशाली होती है। जब आसपास के लोग घबराहट या अनावश्यक नाटक कर रहे हों, तो उनसे तेज चिल्लाने की जरूरत नहीं है। सही मार्गदर्शन से जुड़े रहें और अपने कर्म पर ध्यान दें।"
+      },
+      "audio": {
+        "en": "1_14_en.ogg",
+        "mr": "1_14_mr.ogg",
+        "hi": "1_14_hi.ogg"
+      }
+    },
+    {
+      "order_index": 15,
+      "chapter": 1,
+      "verse": 15,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "पाञ्चजन्यं हृषीकेशो देवदत्तं धनञ्जयः।\nपौण्ड्रं दध्मौ महाशङ्खं भीमकर्मा वृकोदरः॥",
+      "en": {
+        "meaning": "Hrishikesha blew the Panchajanya conch, Dhananjaya blew the Devadatta, and Bhima, performer of mighty deeds, blew his great conch named Paundra.",
+        "life_lesson": "Notice that each warrior carried a distinct conch matching their unique nature—Krishna's Panchajanya, Arjuna's Devadatta, and Bhima's massive Paundra. None of them tried to imitate someone else's sound or style. In daily life, we often waste years copying other people's career paths, habits, or personalities. You perform at your best when you understand your own natural strengths and build upon them. Embrace your authentic voice rather than forcing yourself into someone else's mold.",
+        "vocab": {
+          "word": "Authentic",
+          "pronunciation": "aw-THEN-tik",
+          "meaning_mr": "खरा / अस्सल",
+          "meaning_hi": "सच्चा / वास्तविक"
+        }
+      },
+      "mr": {
+        "meaning": "हृषीकेश श्रीकृष्णांनी पांचजन्य, धनंजय अर्जुनाने देवदत्त आणि महापराक्रमी भीमाने पौंड्र नावाचा महाशंख फुंकला.",
+        "life_lesson": "प्रत्येक योद्ध्याचा शंख वेगळा होता आणि त्याचा आवाजही त्याच्या स्वभावाला साजेसा होता. कोणीही दुसऱ्याची नक्कल करण्याचा प्रयत्न केला नाही. आपल्या आयुष्यातही आपण अनेकदा इतरांचे करिअर, शैली किंवा सवयी कॉपी करण्यात आपली वर्षे वाया घालवतो. जेव्हा आपण स्वतःची खरी ताकद ओळखतो आणि त्यानुसार काम करतो, तेव्हाच आपली सर्वोत्तम कामगिरी समोर येते. इतरांसारखे बनण्याचा प्रयत्न करण्यापेक्षा स्वतःची मूळ ओळख आणि क्षमता विकसित करा."
+      },
+      "hi": {
+        "meaning": "हृषीकेश श्रीकृष्ण ने पांचजन्य शंख, धनंजय अर्जुन ने देवदत्त शंख और महान कर्म करने वाले भीम ने पौंड्र नामक महाशंख बजाया।",
+        "life_lesson": "ध्यान दीजिए कि हर योद्धा का शंख अलग था और उसकी ध्वनि भी उनके स्वभाव के अनुरूप थी। किसी ने भी दूसरे की नकल करने की कोशिश नहीं की। जीवन में भी हम अक्सर दूसरों के करियर, जीवनशैली या तरीकों की नकल करने में अपनी ऊर्जा नष्ट कर देते हैं। आप तभी सर्वश्रेष्ठ प्रदर्शन करते हैं जब अपनी स्वाभाविक शक्तियों को पहचानकर उन पर काम करते हैं। किसी और के सांचे में ढलने के बजाय अपनी मौलिकता को निखारें।"
+      },
+      "audio": {
+        "en": "1_15_en.ogg",
+        "mr": "1_15_mr.ogg",
+        "hi": "1_15_hi.ogg"
+      }
+    },
+    {
+      "order_index": 16,
+      "chapter": 1,
+      "verse": 16,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अनन्तविजयं राजा कुन्तीपुत्रो युधिष्ठिरः।\nनकुलः सहदेवश्च सुघोषमणिपुष्पकौ॥",
+      "en": {
+        "meaning": "King Yudhishthira, the son of Kunti, blew his conch Anantavijaya, while Nakula and Sahadeva blew their conches named Sughosha and Manipushpaka.",
+        "life_lesson": "All five Pandava brothers stood completely united, each stepping forward in clear order without jealousy or confusion. Remember that Yudhishthira, Nakula, and Sahadeva were not loud boasters—yet when duty called, they stood right beside Arjuna and Bhima with unwavering discipline. In any family or team, harmony and mutual respect multiply everyone's strength. When brothers, friends, or colleagues support each other without ego clashes, even the toughest challenges become manageable.",
+        "vocab": {
+          "word": "Unwavering",
+          "pronunciation": "uhn-WAY-ver-ing",
+          "meaning_mr": "अढळ / स्थिर",
+          "meaning_hi": "अडिग / स्थिर"
+        }
+      },
+      "mr": {
+        "meaning": "कुंतीपुत्र राजा युधिष्ठिराने अनंतविजय नावाचा शंख फुंकला, तर नकुल आणि सहदेवाने अनुक्रमे सुघोष आणि मणिपुष्पक हे शंख वाजवले.",
+        "life_lesson": "पाचही पांडव बंधू कोणत्याही हेव्यादाव्याशिवाय किंवा गोंधळाशिवाय एका सुरात आणि शिस्तीत उभे होते. युधिष्ठिर, नकुल आणि सहदेव हे कधीही बडेजाव मिरवणारे नव्हते, तरीही कर्तव्याची वेळ येताच ते पूर्ण निष्ठेने उभे राहिले. कोणत्याही कुटुंबात किंवा टीममध्ये जेव्हा परस्पर आदर आणि एकजूट असते, तेव्हा सर्वांची ताकद अनेक पटींनी वाढते. अहंकार बाजूला ठेवून एकमेकांना साथ दिल्यास मोठ्यात मोठे संकटही सहज पार करता येते."
+      },
+      "hi": {
+        "meaning": "कुंतीपुत्र राजा युधिष्ठिर ने अनंतविजय नामक शंख बजाया, तथा नकुल और सहदेव ने सुघोष और मणिपुष्पक नामक शंख बजाए।",
+        "life_lesson": "पांचों पांडव भाई बिना किसी ईर्ष्या या भ्रम के पूरी एकता और अनुशासन के साथ खड़े थे। युधिष्ठिर, नकुल और सहदेव कभी दिखावा नहीं करते थे, लेकिन जब कर्तव्य की घड़ी आई तो वे पूरी दृढ़ता से आगे आए। किसी भी परिवार या टीम में आपसी सम्मान और एकता सबकी शक्ति को कई गुना बढ़ा देती है। जब भाई, मित्र या सहकर्मी अहंकार छोड़कर एक-दूसरे का हाथ थामते हैं, तो कठिन से कठिन चुनौती भी आसान हो जाती है।"
+      },
+      "audio": {
+        "en": "1_16_en.ogg",
+        "mr": "1_16_mr.ogg",
+        "hi": "1_16_hi.ogg"
+      }
+    },
+    {
+      "order_index": 17,
+      "chapter": 1,
+      "verse": 17,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "काश्यश्च परमेष्वासः शिखण्डी च महारथः।\nधृष्टद्युम्नो विराटश्च सात्यकिश्चापराजितः॥",
+      "en": {
+        "meaning": "The great archer King of Kashi, the mighty warrior Shikhandi, Dhrishtadyumna, Virata, and the unconquered Satyaki also blew their conches.",
+        "life_lesson": "Notice how Satyaki is described here as 'unconquered.' Satyaki was a close friend and student of Arjuna who stood firmly on the side of truth regardless of political pressure. In real life, true friends are not the ones who only show up during celebrations—they are the ones whose integrity stays unconquered when standing with you requires sacrifice. Choose your close circle carefully, and strive to be that kind of reliable, principled friend to others.",
+        "vocab": {
+          "word": "Principled",
+          "pronunciation": "PRIN-suh-puhld",
+          "meaning_mr": "तत्त्वनिष्ठ / प्रामाणिक",
+          "meaning_hi": "सिद्धांतवादी / ईमानदार"
+        }
+      },
+      "mr": {
+        "meaning": "तसेच श्रेष्ठ धनुर्धर काशीराज, महारथी शिखंडी, धृष्टद्युम्न, राजा विराट आणि अजिंक्य सात्यकी यांनीही आपापले शंख फुंकले.",
+        "life_lesson": "येथे सात्यकीचे वर्णन 'अजिंक्य' असे केले आहे. सात्यकी हा अर्जुनाचा जवळचा मित्र आणि शिष्य होता, ज्याने कोणत्याही राजकीय दबावाला बळी न पडता नेहमी सत्याची साथ दिली. आपल्या आयुष्यातही खरे मित्र तेच असतात जे फक्त आनंदाच्या किंवा पार्टीच्या वेळीच नाही, तर कठीण आणि संघर्षाच्या काळातही तत्त्वांशी तडजोड न करता आपल्यासोबत उभे राहतात. आपली मैत्री विचारपूर्वक निवडा आणि स्वतःही इतरांसाठी असेच विश्वासू मित्र बना."
+      },
+      "hi": {
+        "meaning": "महान धनुर्धर काशीराज, महारथी शिखंडी, धृष्टद्युम्न, राजा विराट और अजेय सात्यकि ने भी अपने-अपने शंख बजाए।",
+        "life_lesson": "यहाँ सात्यकि को 'अजेय' कहा गया है। सात्यकि अर्जुन के घनिष्ठ मित्र और शिष्य थे, जिन्होंने किसी भी दबाव के सामने झुके बिना हमेशा सत्य का साथ दिया। जीवन में भी सच्चे मित्र वे नहीं होते जो केवल खुशियों और उत्सवों में शामिल हों, बल्कि वे होते हैं जो कठिन समय में भी अपने सिद्धांतों पर अडिग रहकर आपका साथ निभाते हैं। अपने करीबी लोगों का चुनाव समझदारी से करें और स्वयं भी दूसरों के लिए ऐसे ही भरोसेमंद मित्र बनें।"
+      },
+      "audio": {
+        "en": "1_17_en.ogg",
+        "mr": "1_17_mr.ogg",
+        "hi": "1_17_hi.ogg"
+      }
+    },
+    {
+      "order_index": 18,
+      "chapter": 1,
+      "verse": 18,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "द्रुपदो द्रौपदेयाश्च सर्वशः पृथिवीपते।\nसौभद्रश्च महाबाहुः शङ्खान्दध्मुः पृथक्पृथक्॥",
+      "en": {
+        "meaning": "O Lord of the Earth, King Drupada, the sons of Draupadi, and the mighty-armed Abhimanyu also blew their respective conches, each individually.",
+        "life_lesson": "Look at the words 'each individually.' Every warrior, from senior King Drupada down to young Abhimanyu, stepped up and sounded their own conch with personal commitment. In life, big goals are never achieved when one or two people carry the whole burden while everyone else watches silently. Progress happens when every member of a family or team takes individual ownership of their responsibility. Never assume your contribution is too small—when everyone plays their part sincerely, the collective impact becomes unstoppable.",
+        "vocab": {
+          "word": "Ownership",
+          "pronunciation": "OH-ner-ship",
+          "meaning_mr": "जबाबदारी स्वीकारणे",
+          "meaning_hi": "जिम्मेदारी लेना"
+        }
+      },
+      "mr": {
+        "meaning": "हे पृथ्वीपती धृतराष्ट्रा, राजा द्रुपद, द्रौपदीचे पुत्र आणि महाबाहू अभिमन्यु या सर्वांनीही आपापले शंख स्वतंत्रपणे फुंकले.",
+        "life_lesson": "या श्लोकातील 'स्वतंत्रपणे' हा शब्द खूप अर्थपूर्ण आहे. ज्येष्ठ राजा द्रुपदांपासून ते तरुण अभिमन्यूपर्यंत प्रत्येकाने स्वतःची जबाबदारी स्वीकारून आपला शंख वाजवला. आयुष्यात जेव्हा एक-दोन व्यक्तीच सर्व ओझे उचलतात आणि बाकीचे फक्त बघत राहतात, तेव्हा मोठे यश मिळत नाही. कुटुंबातील किंवा टीममधील प्रत्येक सदस्याने जेव्हा स्वतःच्या कामाची वैयक्तिक जबाबदारी घेतली, तेव्हाच प्रगती होते. माझे योगदान लहान आहे असे कधीही समजू नका."
+      },
+      "hi": {
+        "meaning": "हे पृथ्वीपति, राजा द्रुपद, द्रौपदी के पुत्रों और महाबाहु अभिमन्यु ने भी अलग-अलग अपने-अपने शंख बजाए।",
+        "life_lesson": "इस श्लोक में 'अलग-अलग' शब्द पर ध्यान दीजिए। वरिष्ठ राजा द्रुपद से लेकर युवा अभिमन्यु तक, हर किसी ने व्यक्तिगत रूप से आगे बढ़कर अपना शंख बजाया। जीवन में बड़े लक्ष्य तब पूरे नहीं होते जब केवल एक-दो लोग सारा बोझ उठाएं और बाकी लोग चुपचाप देखते रहें। सफलता तब मिलती है जब परिवार या टीम का हर सदस्य अपनी जिम्मेदारी खुद लेता है। कभी यह मत सोचिए कि आपका योगदान छोटा है; सबका ईमानदार प्रयास मिलकर अजेय शक्ति बन जाता है।"
+      },
+      "audio": {
+        "en": "1_18_en.ogg",
+        "mr": "1_18_mr.ogg",
+        "hi": "1_18_hi.ogg"
+      }
+    },
+    {
+      "order_index": 19,
+      "chapter": 1,
+      "verse": 19,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "स घोषो धार्तराष्ट्राणां हृदयानि व्यदारयत्।\nनभश्च पृथिवीं चैव तुमुलोऽभ्यनुनादयन्॥",
+      "en": {
+        "meaning": "That tumultuous roar resounded through both the sky and the earth, shattering the hearts of Dhritarashtra's sons.",
+        "life_lesson": "Earlier, the Kauravas had made an even louder racket with hundreds of drums—yet the Pandavas' hearts never shook. Why did the Pandavas' conch sound shatter the Kauravas' hearts? Because the Pandavas stood on truth, while the Kauravas stood on deceit and stolen rights. In real life, a guilty conscience always trembles when confronted by quiet truth. When your intentions are clean and your hard work is honest, you never need to fear external noise—truth carries a strength that falsehood cannot withstand.",
+        "vocab": {
+          "word": "Deceit",
+          "pronunciation": "dih-SEET",
+          "meaning_mr": "फसवणूक / कपट",
+          "meaning_hi": "छल / धोखा"
+        }
+      },
+      "mr": {
+        "meaning": "आकाश आणि पृथ्वी यांना दणाणून सोडणाऱ्या त्या प्रचंड घोषाने धृतराष्ट्राच्या पुत्रांची हृदये विदीर्ण करून टाकली.",
+        "life_lesson": "थोडा वेळ आधी कौरवांनी शेकडो वाद्ये वाजवून मोठा आवाज केला होता, पण पांडवांचे मन जराही डगमगले नाही. मग पांडवांच्या शंखनादाने कौरवांची हृदये का हादरली? कारण पांडव सत्याच्या बाजूने उभे होते, तर कौरव कपट आणि अन्यायाच्या पायावर उभे होते. आयुष्यातही मनात चोर असेल तर सत्याचा छोटासा आवाजही घाबरवून टाकतो. जेव्हा तुमचा हेतू स्वच्छ आणि मेहनत प्रामाणिक असते, तेव्हा बाहेरील गोंगाटाला घाबरण्याची अजिबात गरज नसते."
+      },
+      "hi": {
+        "meaning": "आकाश और पृथ्वी को गुंजायमान करने वाले उस प्रचंड घोष ने धृतराष्ट्र के पुत्रों के हृदयों को विदीर्ण कर दिया।",
+        "life_lesson": "कुछ क्षण पहले कौरवों ने सैकड़ों वाद्य बजाकर भारी शोर किया था, लेकिन पांडवों का मन जरा भी नहीं घबराया। फिर पांडवों के शंखनाद ने कौरवों के हृदय क्यों हिला दिए? क्योंकि पांडव सत्य के साथ खड़े थे, जबकि कौरव छल और अन्याय के सहारे खड़े थे। जीवन में भी जब मन में अपराधबोध होता है, तो सत्य की एक आवाज भी भीतर तक कंपा देती है। यदि आपके इरादे नेक और मेहनत सच्ची है, तो किसी भी बाहरी शोर से डरने की आवश्यकता नहीं है।"
+      },
+      "audio": {
+        "en": "1_19_en.ogg",
+        "mr": "1_19_mr.ogg",
+        "hi": "1_19_hi.ogg"
+      }
+    },
+    {
+      "order_index": 20,
+      "chapter": 1,
+      "verse": 20,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अथ व्यवस्थितान्दृष्ट्वा धार्तराष्ट्रान्कपिध्वजः।\nप्रवृत्ते शस्त्रसम्पाते धनुरुद्यम्य पाण्डवः॥",
+      "en": {
+        "meaning": "Then, seeing Dhritarashtra's sons arrayed in position and weapons about to be discharged, Arjuna, whose chariot bore the emblem of Hanuman, lifted his bow.",
+        "life_lesson": "Notice that Arjuna did not start the conflict—he tried every peaceful path for years. Yet the moment the battle became unavoidable and weapons were about to fly, he lifted his bow decisively without hesitation. In life, being peaceful does not mean being passive or weak. You should always seek harmony first, but when a defining exam, career challenge, or moment of truth arrives, step up with full readiness and focus.",
+        "vocab": {
+          "word": "Emblem",
+          "pronunciation": "EM-bluhm",
+          "meaning_mr": "प्रतीक / चिन्ह",
+          "meaning_hi": "प्रतीक / चिह्न"
+        }
+      },
+      "mr": {
+        "meaning": "त्यानंतर धृतराष्ट्राचे पुत्र युद्धासाठी सज्ज झालेले पाहून आणि शस्त्रे चालण्यास सुरुवात होणार इतक्यात, ज्याच्या रथावर हनुमानाचे चिन्ह आहे त्या अर्जुनाने आपले धनुष्य उचलले.",
+        "life_lesson": "अर्जुनाने स्वतःहून कधीही युद्ध सुरू केले नाही; पांडवांनी अनेक वर्षे शांततेचे सर्व मार्ग वापरून पाहिले. पण जेव्हा संघर्ष अटळ झाला, तेव्हा कोणताही संकोच न बाळगता अर्जुनाने आपले धनुष्य उचलले. आयुष्यात शांत स्वभावाचे असणे म्हणजे कमजोर असणे नव्हे. नेहमी सामंजस्याने प्रश्न सोडवण्याचा प्रयत्न करा, पण जेव्हा परीक्षेची किंवा निर्णायक कृतीची वेळ येते, तेव्हा पूर्ण तयारीने आणि धाडसाने उभे राहा."
+      },
+      "hi": {
+        "meaning": "तब धृतराष्ट्र के पुत्रों को युद्ध के लिए व्यवस्थित खड़ा देखकर और शस्त्र चलने ही वाले थे कि हनुमान की ध्वजा वाले अर्जुन ने अपना धनुष उठा लिया।",
+        "life_lesson": "अर्जुन ने कभी स्वयं युद्ध की पहल नहीं की; पांडवों ने वर्षों तक शांति के हर प्रयास किए। लेकिन जब संघर्ष अनिवार्य हो गया, तो बिना किसी हिचकिचाहट के अर्जुन ने अपना धनुष उठा लिया। जीवन में शांत और विनम्र होने का अर्थ कमजोर होना नहीं है। हमेशा प्रेम और समझदारी से समाधान खोजें, लेकिन जब निर्णायक परीक्षा या कर्तव्य की घड़ी सामने आए, तो पूरी तैयारी और दृढ़ता के साथ आगे बढ़ें।"
+      },
+      "audio": {
+        "en": "1_20_en.ogg",
+        "mr": "1_20_mr.ogg",
+        "hi": "1_20_hi.ogg"
+      }
+    },
+    {
+      "order_index": 21,
+      "chapter": 1,
+      "verse": 21,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "हृषीकेशं तदा वाक्यमिदमाह महीपते।\nसेनयोरुभयोर्मध्ये रथं स्थापय मेऽच्युत॥",
+      "en": {
+        "meaning": "O King, Arjuna then spoke these words to Hrishikesha: O Achyuta, please place my chariot right between the two armies.",
+        "life_lesson": "Look at the names used for Krishna here: 'Hrishikesha' (Master of the Senses) and 'Achyuta' (the One who never wavers). Before rushing into the heat of battle, Arjuna asks Krishna to pause the chariot right in the center so he can observe calmly. Whenever life pulls you into a heated argument, a major financial choice, or a career crossroad, never react blindly in the heat of the moment. Step back, pause in the center, and look at the whole situation with a steady mind.",
+        "vocab": {
+          "word": "Crossroad",
+          "pronunciation": "KRAWS-rohd",
+          "meaning_mr": "निर्णायक वळण",
+          "meaning_hi": "निर्णायक मोड़"
+        }
+      },
+      "mr": {
+        "meaning": "हे राजा धृतराष्ट्रा, त्यावेळी अर्जुनाने हृषीकेश श्रीकृष्णांना हे वाक्य सांगितले: हे अच्युता, माझा रथ दोन्ही सैन्यांच्या मध्यभागी नेऊन उभा कर.",
+        "life_lesson": "येथे श्रीकृष्णांसाठी 'हृषीकेश' म्हणजे इंद्रियांचा स्वामी आणि 'अच्युत' म्हणजे कधीही न डगमगणारा अशी दोन नावे वापरली आहेत. युद्धाच्या गोंधळात उडी घेण्यापूर्वी अर्जुन रथ मध्यभागी थांबवून शांतपणे सर्व परिस्थिती पाहू इच्छितो. आपल्या आयुष्यातही जेव्हा मोठा वाद सुरू असतो किंवा करिअरचा महत्त्वाचा निर्णय घ्यायचा असतो, तेव्हा भावनेच्या भरात लगेच प्रतिक्रिया देऊ नका. एक पाऊल मागे घ्या, शांतपणे थांबा आणि संपूर्ण चित्राचा नीट विचार करा."
+      },
+      "hi": {
+        "meaning": "हे राजन, उस समय अर्जुन ने हृषीकेश श्रीकृष्ण से ये वचन कहे: हे अच्युत, मेरे रथ को दोनों सेनाओं के ठीक बीच में ले जाकर खड़ा कर दीजिए।",
+        "life_lesson": "यहाँ श्रीकृष्ण के लिए 'हृषीकेश' अर्थात इंद्रियों के स्वामी और 'अच्युत' अर्थात कभी न डिगने वाले नामों का प्रयोग हुआ है। युद्ध के आवेश में कूदने से पहले अर्जुन रथ को बीच में रोककर पूरी स्थिति को देखना चाहता है। जीवन में भी जब कोई बड़ा विवाद चल रहा हो या करियर का अहम फैसला लेना हो, तो जल्दबाजी में प्रतिक्रिया मत दीजिए। थोड़ा रुकिए, मन को शांत कीजिए और पूरी परिस्थिति को निष्पक्ष होकर समझिए।"
+      },
+      "audio": {
+        "en": "1_21_en.ogg",
+        "mr": "1_21_mr.ogg",
+        "hi": "1_21_hi.ogg"
+      }
+    },
+    {
+      "order_index": 22,
+      "chapter": 1,
+      "verse": 22,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "यावदेतान्निरिक्षेऽहं योद्धुकामानवस्थितान्।\nकैर्मया सह योद्धव्यमस्मिन् रणसमुद्यमे॥",
+      "en": {
+        "meaning": "So that I may carefully observe those who stand here eager for battle, and see clearly whom I must face in this great clash of arms.",
+        "life_lesson": "Arjuna wants to examine the exact challenges standing in front of him before launching his arrows. In real life, many people fail at exams, startups, or personal goals because they jump in blindly without assessing what they are truly up against. Smart preparation always begins with honest observation. Take time to study the syllabus, understand the obstacles, and know exactly what effort is required—when you see a challenge clearly, half the fear disappears.",
+        "vocab": {
+          "word": "Assess",
+          "pronunciation": "uh-SES",
+          "meaning_mr": "अंदाज घेणे / तपासणे",
+          "meaning_hi": "आकलन करना / जांचना"
+        }
+      },
+      "mr": {
+        "meaning": "जेणेकरून युद्धाच्या इच्छेने येथे उभे राहिलेल्या या लोकांचे मी नीट निरीक्षण करू शकेन आणि या युद्धात मला कोणाकोणाशी लढावे लागणार आहे हे पाहू शकेन.",
+        "life_lesson": "बाण सोडण्यापूर्वी आपल्यासमोर नेमकी कोणती आव्हाने उभी आहेत हे अर्जुन नीट पाहून घेऊ इच्छितो. आयुष्यात अनेकजण परीक्षेत, व्यवसायात किंवा ध्येयामध्ये अपयशी ठरतात कारण ते समोरच्या अडचणींचा अंदाज न घेताच अंधारात उडी मारतात. कोणत्याही यशाची पहिली पायरी म्हणजे समोरच्या परिस्थितीचे प्रामाणिक निरीक्षण करणे. अभ्यासक्रम, आव्हाने आणि आवश्यक मेहनत यांचा आधीच नीट अभ्यास करा; आव्हान स्पष्ट दिसू लागले की निम्मी भीती आपोआप संपते."
+      },
+      "hi": {
+        "meaning": "ताकि मैं युद्ध की इच्छा से यहाँ खड़े हुए इन लोगों को भली-भांति देख सकूँ और जान सकूँ कि इस संग्राम में मुझे किन-किन के साथ युद्ध करना है।",
+        "life_lesson": "बाण चलाने से पहले अर्जुन स्पष्ट रूप से देखना चाहता है कि उसके सामने कौन-कौन सी चुनौतियां खड़ी हैं। जीवन में बहुत से लोग परीक्षा, व्यापार या लक्ष्य में इसलिए असफल हो जाते हैं क्योंकि वे बिना सोचे-समझे काम शुरू कर देते हैं। किसी भी बड़ी सफलता की शुरुआत सही आकलन से होती है। अपनी चुनौतियों, आवश्यक मेहनत और बाधाओं को पहले ही शांत मन से समझ लीजिए; जब समस्या साफ दिखाई देती है, तो आधा डर अपने आप खत्म हो जाता है।"
+      },
+      "audio": {
+        "en": "1_22_en.ogg",
+        "mr": "1_22_mr.ogg",
+        "hi": "1_22_hi.ogg"
+      }
+    },
+    {
+      "order_index": 23,
+      "chapter": 1,
+      "verse": 23,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "योत्स्यमानानवेक्षेऽहं य एतेऽत्र समागताः।\nधार्तराष्ट्रस्य दुर्बुद्धेर्युद्धे प्रियचिकीर्षवः॥",
+      "en": {
+        "meaning": "I wish to look upon those who have gathered here ready to fight, eager to please the evil-minded son of Dhritarashtra in this battle.",
+        "life_lesson": "Notice how Arjuna describes the warriors on the opposite side: they came 'to please the evil-minded son of Dhritarashtra.' Many of them were not evil themselves—they simply went along with a toxic leader out of obligation, greed, or peer pressure. This is a sharp warning for everyday life: be very careful whose agenda you support just to fit in or please someone powerful. Before lending your time, talent, or loyalty to any group, ask whether their cause is genuinely ethical.",
+        "vocab": {
+          "word": "Agenda",
+          "pronunciation": "uh-JEN-duh",
+          "meaning_mr": "छुपा हेतू / कार्यसूची",
+          "meaning_hi": "उद्देश्य / कार्यसूची"
+        }
+      },
+      "mr": {
+        "meaning": "दुर्बुद्धी धृतराष्ट्रपुत्र दुर्योधनाचे युद्धात प्रिय करण्यासाठी जे लोक येथे लढण्यासाठी एकत्र आले आहेत, त्यांना मी पाहू इच्छितो.",
+        "life_lesson": "येथे अर्जुनाने समोरच्या योद्ध्यांचे नेमके वर्णन केले आहे—ते सर्वजण 'दुर्बुद्धी दुर्योधनाला खूश करण्यासाठी' येथे जमले आहेत. त्यातील अनेकजण स्वतः वाईट नव्हते, पण केवळ दबाव, लोभ किंवा नात्यामुळे ते एका चुकीच्या व्यक्तीच्या पाठीशी उभे राहिले. आपल्या आयुष्यातही फक्त कोणाला तरी खूश करण्यासाठी किंवा समूहात टिकून राहण्यासाठी चुकीच्या गोष्टींना कधीही पाठिंबा देऊ नका. तुमचा वेळ आणि निष्ठा देण्यापूर्वी समोरच्या व्यक्तीचा हेतू चांगला आहे का हे नक्की तपासा."
+      },
+      "hi": {
+        "meaning": "दुर्बुद्धि दुर्योधन का युद्ध में भला चाहने के लिए जो लोग यहाँ लड़ने के उद्देश्य से एकत्र हुए हैं, मैं उन सबको देखना चाहता हूँ।",
+        "life_lesson": "अर्जुन यहाँ विरोधी पक्ष के योद्धाओं की असली स्थिति बताता है—वे सब 'दुर्बुद्धि दुर्योधन को प्रसन्न करने' के लिए इकट्ठा हुए हैं। उनमें से कई लोग स्वयं बुरे नहीं थे, लेकिन केवल स्वार्थ, दबाव या संकोच के कारण एक गलत व्यक्ति के साथ खड़े हो गए। हमारे जीवन के लिए यह एक बड़ी चेतावनी है: केवल किसी ताकतवर व्यक्ति को खुश करने या भीड़ का हिस्सा बनने के लिए कभी भी गलत काम का समर्थन मत कीजिए। अपनी निष्ठा और समय देने से पहले उद्देश्य की सच्चाई जरूर परखें।"
+      },
+      "audio": {
+        "en": "1_23_en.ogg",
+        "mr": "1_23_mr.ogg",
+        "hi": "1_23_hi.ogg"
+      }
+    },
+    {
+      "order_index": 24,
+      "chapter": 1,
+      "verse": 24,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "सञ्जय उवाच।\nएवमुक्तो हृषीकेशो गुडाकेशेन भारत।\nसेनयोरुभयोर्मध्ये स्थापयित्वा रथोत्तमम्॥",
+      "en": {
+        "meaning": "Sanjaya said: O descendant of Bharata, having been thus addressed by Gudakesha, Hrishikesha drove that magnificent chariot right between the two armies.",
+        "life_lesson": "Look at the title used for Arjuna here: 'Gudakesha,' which means one who has conquered sleep and laziness. Arjuna earned this name through years of disciplined late-night archery practice. Yet notice that even a disciplined warrior still needs a wise charioteer like Krishna to guide him into the right position. In life, hard work and self-discipline are essential, but combining your effort with honest mentorship prevents blind spots and keeps you steady when big decisions arrive.",
+        "vocab": {
+          "word": "Mentorship",
+          "pronunciation": "MEN-tor-ship",
+          "meaning_mr": "मार्गदर्शन",
+          "meaning_hi": "मार्गदर्शन"
+        }
+      },
+      "mr": {
+        "meaning": "संजय म्हणतात: हे भरतवंशी धृतराष्ट्रा, निद्रेवर विजय मिळवलेल्या गुडाकेश अर्जुनाने असे सांगितल्यावर हृषीकेश श्रीकृष्णांनी तो उत्तम रथ दोन्ही सैन्यांच्या मध्यभागी नेऊन उभा केला.",
+        "life_lesson": "येथे अर्जुनासाठी 'गुडाकेश' म्हणजे झोपेवर आणि आळसावर विजय मिळवणारा असे विशेषण वापरले आहे. रात्रंदिवस सराव करून अर्जुनाने ही शिस्त कमावली होती. तरीही अशा महान योद्ध्याला योग्य जागी नेण्यासाठी श्रीकृष्णांसारख्या सारथ्याची गरज लागली. आपल्या आयुष्यातही कठोर परिश्रम आणि शिस्त आवश्यक आहेच, पण त्यासोबत योग्य मार्गदर्शकाचा सल्ला घेतल्यास आपण मोठ्या चुका टाळू शकतो आणि कठीण निर्णयांमध्ये स्थिर राहू शकतो."
+      },
+      "hi": {
+        "meaning": "संजय बोले: हे भरतवंशी धृतराष्ट्र, निद्रा को जीतने वाले गुडाकेश अर्जुन द्वारा इस प्रकार कहे जाने पर हृषीकेश श्रीकृष्ण ने उस श्रेष्ठ रथ को दोनों सेनाओं के बीच में खड़ा कर दिया।",
+        "life_lesson": "यहाँ अर्जुन के लिए 'गुडाकेश' शब्द का प्रयोग हुआ है, जिसका अर्थ है नींद और आलस्य को जीतने वाला। वर्षों के कठोर अभ्यास से अर्जुन ने यह अनुशासन हासिल किया था। फिर भी इतने महान योद्धा को सही दिशा में ले जाने के लिए श्रीकृष्ण जैसे सारथी की आवश्यकता पड़ी। जीवन में भी कड़ी मेहनत और आत्म-अनुशासन के साथ जब किसी अनुभवी मार्गदर्शक की सलाह जुड़ जाती है, तो बड़ी से बड़ी चुनौती को संभालना आसान हो जाता है।"
+      },
+      "audio": {
+        "en": "1_24_en.ogg",
+        "mr": "1_24_mr.ogg",
+        "hi": "1_24_hi.ogg"
+      }
+    },
+    {
+      "order_index": 25,
+      "chapter": 1,
+      "verse": 25,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "भीष्मद्रोणप्रमुखतः सर्वेषां च महीक्षिताम्।\nउवाच पार्थ पश्यैतान्समवेतान्कुरूनिति॥",
+      "en": {
+        "meaning": "Directly in front of Bhishma, Drona, and all the assembled rulers of the world, Krishna said: O Partha, behold all these Kurus gathered together here.",
+        "life_lesson": "Notice where Krishna deliberately parks the chariot—right in front of Bhishma and Drona, the two elders Arjuna loved most. Krishna did not hide the hardest part of the problem; He brought Arjuna face-to-face with his deepest emotional attachment so it could be healed once and for all. In real life, avoiding uncomfortable conversations or hiding from your biggest fears never solves them. Facing your hardest reality directly is the first step toward genuine inner clarity.",
+        "vocab": {
+          "word": "Deliberately",
+          "pronunciation": "dih-LIB-er-uht-lee",
+          "meaning_mr": "जाणीवपूर्वक / ठरवून",
+          "meaning_hi": "जानबूझकर / सोच-समझकर"
+        }
+      },
+      "mr": {
+        "meaning": "भीष्म, द्रोणाचार्य आणि सर्व राजांसमोर रथ उभा करून श्रीकृष्ण म्हणाले: हे पार्था, येथे एकत्र जमलेल्या या सर्व कुरुवंशीयांकडे नीट पाहा.",
+        "life_lesson": "श्रीकृष्णांनी रथ नेमका भीष्म आणि द्रोणाचार्यांसमोर का उभा केला? कारण या दोघांबद्दल अर्जुनाच्या मनात सर्वाधिक प्रेम आणि आदर होता. श्रीकृष्णांनी अर्जुनाची सर्वात मोठी भावनिक कमजोरी लपवून ठेवली नाही, तर तिला थेट समोर आणले जेणेकरून तिचे कायमचे निराकरण व्हावे. आपल्या आयुष्यातही कठीण प्रसंग टाळल्याने किंवा भीतीपासून दूर पळाल्याने प्रश्न सुटत नाहीत. सर्वात कठीण वास्तवाचा थेट सामना करणे हीच खऱ्या समाधानाची पहिली पायरी असते."
+      },
+      "hi": {
+        "meaning": "भीष्म, द्रोण और सभी राजाओं के ठीक सामने रथ रोककर श्रीकृष्ण बोले: हे पार्थ, यहाँ एकत्र हुए इन सभी कुरुवंशियों को भली-भांति देखो।",
+        "life_lesson": "श्रीकृष्ण ने जानबूझकर रथ को ठीक भीष्म और द्रोणाचार्य के सामने खड़ा किया, क्योंकि इन्हीं दोनों से अर्जुन का सबसे गहरा भावनात्मक लगाव था। कृष्ण ने समस्या के सबसे कठिन हिस्से को छिपाया नहीं, बल्कि अर्जुन को उसकी सबसे बड़ी कमजोरी के सामने ला खड़ा किया ताकि उसका स्थायी समाधान हो सके। जीवन में भी कठिन सच से मुंह मोड़ने या डर से भागने से समस्याएं खत्म नहीं होतीं। वास्तविकता का सीधा सामना करना ही मानसिक स्पष्टता की शुरुआत है।"
+      },
+      "audio": {
+        "en": "1_25_en.ogg",
+        "mr": "1_25_mr.ogg",
+        "hi": "1_25_hi.ogg"
+      }
+    },
+    {
+      "order_index": 26,
+      "chapter": 1,
+      "verse": 26,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "तत्रापश्यत्स्थितान्पार्थः पितॄनथ पितामहान्।\nआचार्यान्मातुलान्भ्रातॄन्पुत्रान्पौत्रान्सखींस्तथा॥",
+      "en": {
+        "meaning": "There Arjuna saw standing in both armies fathers, grandfathers, teachers, maternal uncles, brothers, sons, grandsons, and close friends.",
+        "life_lesson": "A moment ago, Arjuna looked at the battlefield like a soldier scanning enemy warriors. Now, suddenly, he stops seeing wrongdoers and starts seeing 'my uncles, my teachers, my friends.' When personal relationships tangle with right and wrong, clear thinking quickly gets blurred. In everyday life, when a close friend or relative makes an unfair choice, emotion tempts us to excuse it. Learning to love people while still standing firmly for what is ethical is one of life's hardest tests.",
+        "vocab": {
+          "word": "Tangle",
+          "pronunciation": "TANG-guhl",
+          "meaning_mr": "गुंतणे / गुंतागुंत होणे",
+          "meaning_hi": "उलझना / जटिल होना"
+        }
+      },
+      "mr": {
+        "meaning": "तेथे अर्जुनाने दोन्ही सैन्यांमध्ये उभे असलेले काका, आजोबा, गुरू, मामा, भाऊ, पुत्र, नातू आणि जवळचे मित्र पाहिले.",
+        "life_lesson": "काही क्षणांपूर्वी अर्जुन रणांगणाकडे एका योद्ध्याच्या नजरेने पाहत होता, पण आता त्याला समोर अन्यायी लोक न दिसता 'माझे आजोबा, माझे गुरू आणि माझे मित्र' दिसू लागले. जेव्हा वैयक्तिक नातेसंबंध आणि न्याय-अन्याय यांची गल्लत होते, तेव्हा माणसाची विचारशक्ती धुसर होते. आपल्या आयुष्यातही जवळचा मित्र किंवा नातेवाईक चुकत असेल, तर प्रेमापोटी आपण त्याच्या चुकीकडे दुर्लक्ष करतो. नात्यांवर प्रेम जपतानाही सत्याची बाजू न सोडणे हीच खरी कसोटी असते."
+      },
+      "hi": {
+        "meaning": "वहाँ अर्जुन ने दोनों सेनाओं में खड़े हुए चाचा-ताऊ, दादा, गुरु, मामा, भाई, पुत्र, पौत्र और घनिष्ठ मित्रों को देखा।",
+        "life_lesson": "कुछ क्षण पहले अर्जुन युद्धभूमि को एक योद्धा की दृष्टि से देख रहा था, लेकिन अब उसे सामने अन्यायी लोग नहीं बल्कि 'मेरे दादा, मेरे गुरु और मेरे मित्र' दिखाई देने लगे। जब व्यक्तिगत रिश्ते और सही-गलत का विवेक आपस में उलझ जाते हैं, तो इंसान की निर्णय क्षमता कमजोर पड़ने लगती है। जीवन में भी जब कोई करीबी मित्र या रिश्तेदार गलत करता है, तो मोह हमें उसे सही ठहराने के लिए मजबूर करता है। अपनों से प्रेम रखते हुए भी सत्य पर अडिग रहना जीवन की सबसे कठिन परीक्षा है।"
+      },
+      "audio": {
+        "en": "1_26_en.ogg",
+        "mr": "1_26_mr.ogg",
+        "hi": "1_26_hi.ogg"
+      }
+    },
+    {
+      "order_index": 27,
+      "chapter": 1,
+      "verse": 27,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "श्वशुरान्सुहृदश्चैव सेनयोरुभयोरपि।\nतान्समीक्ष्य स कौन्तेयः सर्वान्बन्धूनवस्थितान्॥",
+      "en": {
+        "meaning": "He also saw fathers-in-law and well-wishers present in both armies. Looking closely at all those kinsmen arrayed before him, Arjuna, the son of Kunti, was deeply moved.",
+        "life_lesson": "Notice the word 'well-wishers' in both armies. Even good, well-meaning people sometimes end up trapped on opposite sides of a conflict because of past promises or circumstances. In real life, not everyone who disagrees with you is an evil enemy—many are decent people caught in different obligations. Keeping respect and empathy in your heart even during tough disagreements prevents bitterness and keeps your decisions humane.",
+        "vocab": {
+          "word": "Empathy",
+          "pronunciation": "EM-puh-thee",
+          "meaning_mr": "सहानुभूती / समजूतदारपणा",
+          "meaning_hi": "समानुभूति / संवेदनशीलता"
+        }
+      },
+      "mr": {
+        "meaning": "दोन्ही सैन्यांमध्ये सासरे आणि हितचिंतकही उभे असलेले त्याने पाहिले. समोर उभ्या असलेल्या या सर्व आप्तेष्टांना पाहून कुंतीपुत्र अर्जुन अत्यंत भावूक झाला.",
+        "life_lesson": "येथे दोन्ही सैन्यांमध्ये 'हितचिंतक' असल्याचा उल्लेख आहे. अनेकदा चांगले आणि सज्जन लोकही जुन्या वचनांमुळे किंवा परिस्थितीमुळे परस्परविरोधी बाजूंनी उभे राहतात. आपल्या आयुष्यातही प्रत्येक मतभेद असणारी व्यक्ती आपली शत्रू नसते; अनेकजण चांगले असूनही वेगळ्या जबाबदाऱ्यांमध्ये अडकलेले असतात. कठीण वादाच्या काळातही मनात आदर आणि संवेदनशीलता जपल्यास कटुता वाढत नाही आणि आपले निर्णय माणुसकीला धरून राहतात."
+      },
+      "hi": {
+        "meaning": "उसने दोनों सेनाओं में ससुर और शुभचिंतकों को भी खड़ा देखा। अपने सामने स्थित इन सभी संबंधियों को देखकर कुंतीपुत्र अर्जुन अत्यंत भावुक हो गए।",
+        "life_lesson": "यहाँ दोनों सेनाओं में 'शुभचिंतकों' के होने की बात कही गई है। कई बार अच्छे और नेक इंसान भी पुराने वचनों या परिस्थितियों के कारण विपरीत पक्षों में खड़े दिखाई देते हैं। जीवन में भी हर असहमत व्यक्ति हमारा दुश्मन नहीं होता; कई अच्छे लोग अलग-अलग जिम्मेदारियों में बंधे होते हैं। कठिन मतभेदों के बीच भी मन में सम्मान और संवेदनशीलता बनाए रखने से कड़वाहट नहीं फैलती और हमारे फैसले मानवीय बने रहते हैं।"
+      },
+      "audio": {
+        "en": "1_27_en.ogg",
+        "mr": "1_27_mr.ogg",
+        "hi": "1_27_hi.ogg"
+      }
+    },
+    {
+      "order_index": 28,
+      "chapter": 1,
+      "verse": 28,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "कृपया परयाविष्टो विषीदन्निदमब्रवीत्।\nअर्जुन उवाच।\nदृष्ट्वेमं स्वजनं कृष्ण युयुत्सुं समुपस्थितम्॥",
+      "en": {
+        "meaning": "Overwhelmed with deep compassion and sorrow, Arjuna spoke these words: O Krishna, seeing my own kinsmen gathered here eager to fight...",
+        "life_lesson": "Look closely at what happens to Arjuna: genuine compassion for his family suddenly turns into paralyzing sorrow. Empathy is a wonderful human quality, yet when emotion completely overwhelms reason, it blinds us to our duty. Think of a doctor who refuses to perform a necessary surgery because they feel sad seeing the patient in pain—that kind of misplaced pity actually harms the patient. True kindness requires both a warm heart and a clear, courageous mind.",
+        "vocab": {
+          "word": "Compassion",
+          "pronunciation": "kuhm-PASH-uhn",
+          "meaning_mr": "करुणा / दया",
+          "meaning_hi": "करुणा / दया"
+        }
+      },
+      "mr": {
+        "meaning": "अत्यंत करुणेने आणि दुःखाने व्याकुळ होऊन अर्जुन म्हणाला: हे कृष्णा, युद्धाच्या इच्छेने समोर उभ्या असलेल्या माझ्या या स्वजनांना पाहून...",
+        "life_lesson": "येथे अर्जुनाची अवस्था पाहा—कुटुंबाबद्दलची करुणा अचानक त्याला कर्तव्यापासून दूर नेणाऱ्या दुःखात बदलते. दया आणि प्रेम हे उत्तम गुण आहेत, पण जेव्हा भावना विवेकावर पूर्णपणे हावी होतात, तेव्हा माणूस आपले कर्तव्य विसरतो. एखाद्या डॉक्टरने रुग्णाचे दुःख पाहून शस्त्रक्रिया करण्यास नकार दिला, तर ती दया रुग्णाचे नुकसानच करेल. खरी माणुसकी दाखवण्यासाठी कोमल हृदयासोबतच स्पष्ट विचार आणि धाडसी मनाचीही तितकीच गरज असते."
+      },
+      "hi": {
+        "meaning": "अत्यंत करुणा और विषाद से व्याकुल होकर अर्जुन बोले: हे कृष्ण, युद्ध की इच्छा से यहाँ उपस्थित अपने इन स्वजनों को देखकर...",
+        "life_lesson": "यहाँ अर्जुन की मानसिक स्थिति देखिए—अपनों के प्रति करुणा अचानक ऐसे विषाद में बदल जाती है जो उन्हें कर्तव्य से विमुख करने लगती है। संवेदनशीलता एक श्रेष्ठ गुण है, लेकिन जब भावनाएं विवेक पर हावी हो जाती हैं, तो इंसान सही निर्णय नहीं ले पाता। जैसे कोई डॉक्टर मरीज का दर्द देखकर जरूरी ऑपरेशन करने से मना कर दे, तो वह दया मरीज को नुकसान ही पहुंचाएगी। सच्ची करुणा के लिए कोमल हृदय के साथ स्पष्ट बुद्धि और साहस भी जरूरी है।"
+      },
+      "audio": {
+        "en": "1_28_en.ogg",
+        "mr": "1_28_mr.ogg",
+        "hi": "1_28_hi.ogg"
+      }
+    },
+    {
+      "order_index": 29,
+      "chapter": 1,
+      "verse": 29,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "सीदन्ति मम गात्राणि मुखं च परिशुष्यति।\nवेपथुश्च शरीरे मे रोमहर्षश्च जायते॥",
+      "en": {
+        "meaning": "My limbs are giving way, my mouth is drying up, my entire body is trembling, and my hair stands on end.",
+        "life_lesson": "Even Arjuna—the greatest warrior of his era—experienced a full-blown panic attack right before his biggest moment. Look at the physical symptoms he describes: weak knees, dry mouth, trembling hands. Our thoughts directly trigger physical stress inside the body. When you feel nervous before an interview, exam, or difficult talk, do not judge yourself as weak. Recognize it as a normal stress response, slow your breathing down, and let your body settle before speaking or acting.",
+        "vocab": {
+          "word": "Trembling",
+          "pronunciation": "TREM-bling",
+          "meaning_mr": "थपथपणे / कापणे",
+          "meaning_hi": "कांपना / सिहरन"
+        }
+      },
+      "mr": {
+        "meaning": "माझे अवयव गळून जात आहेत, तोंड कोरडे पडत आहे, संपूर्ण शरीर थरथर कापत आहे आणि अंगावर रोमांच उभे राहत आहेत.",
+        "life_lesson": "आपल्या काळातील सर्वश्रेष्ठ योद्धा असलेल्या अर्जुनालाही मोठ्या प्रसंगापूर्वी तीव्र मानसिक तणाव आणि घबराट जाणवली. पाय लटपटणे, तोंड कोरडे पडणे आणि हात कापणे ही विचारांमुळे शरीरावर होणारी थेट प्रतिक्रिया आहे. मुलाखतीपूर्वी, परीक्षेपूर्वी किंवा कठीण संवादापूर्वी तुम्हालाही अशी अस्वस्थता जाणवली, तर स्वतःला कमजोर समजू नका. ही शरीराची नैसर्गिक प्रतिक्रिया आहे हे ओळखा, दीर्घ श्वास घ्या आणि मन शांत झाल्यावरच कृती करा."
+      },
+      "hi": {
+        "meaning": "मेरे अंग शिथिल हो रहे हैं, मुख सूखा जा रहा है, पूरे शरीर में कंपन हो रहा है और रोंगटे खड़े हो रहे हैं।",
+        "life_lesson": "अपने युग के सर्वश्रेष्ठ योद्धा अर्जुन को भी सबसे बड़ी परीक्षा से ठीक पहले तीव्र घबराहट और तनाव का अनुभव हुआ। हाथ-पैर कांपना और मुंह सूखना हमारे विचारों का शरीर पर पड़ने वाला सीधा असर है। इंटरव्यू, परीक्षा या किसी कठिन बातचीत से पहले यदि आपको भी ऐसी बेचैनी हो, तो खुद को कमजोर मत समझिए। इसे एक सामान्य तनाव प्रतिक्रिया मानकर स्वीकार करें, गहरी सांस लें और शरीर के शांत होने के बाद ही अगला कदम उठाएं।"
+      },
+      "audio": {
+        "en": "1_29_en.ogg",
+        "mr": "1_29_mr.ogg",
+        "hi": "1_29_hi.ogg"
+      }
+    },
+    {
+      "order_index": 30,
+      "chapter": 1,
+      "verse": 30,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "गाण्डीवं स्रंसते हस्तात्त्वक्चैव परिदह्यते।\nन च शक्नोम्यवस्थातुं भ्रमतीव च मे मनः॥",
+      "en": {
+        "meaning": "My Gandiva bow is slipping from my hand, my skin feels as though it is burning, I am unable to stand steady, and my mind seems to be whirling in confusion.",
+        "life_lesson": "When emotional confusion takes over, even our strongest tools slip out of our hands—just as the undefeated Gandiva bow slipped from Arjuna's grip. You might have great skills, education, or talent, yet when your mind is spinning with anxiety, you cannot use any of them effectively. Never make permanent life decisions when your mind is whirling in panic. First calm the storm inside your mind; your skills and confidence will naturally return to your grip.",
+        "vocab": {
+          "word": "Whirling",
+          "pronunciation": "WUR-ling",
+          "meaning_mr": "गरगर फिरणे / गोंधळणे",
+          "meaning_hi": "चक्कर खाना / भ्रमित होना"
+        }
+      },
+      "mr": {
+        "meaning": "माझ्या हातातून गांडीव धनुष्य निसटत आहे, त्वचेचा जणू दाह होत आहे, मला स्थिर उभे राहणेही कठीण झाले आहे आणि माझे मन भ्रमित होऊन गरगर फिरत आहे.",
+        "life_lesson": "जेव्हा मनात भावनांचा गोंधळ माजतो, तेव्हा आपल्या हातातील सर्वोत्तम साधनेही निसटू लागतात—जसे अजिंक्य गांडीव धनुष्य अर्जुनाच्या हातातून गळून पडू लागले. तुमच्याकडे कितीही कौशल्य, शिक्षण किंवा गुणवत्ता असली तरी मन अस्वस्थ असेल तर त्याचा उपयोग होत नाही. मन गोंधळलेले असताना आयुष्याचा कोणताही मोठा निर्णय घेऊ नका. आधी मनातील वादळ शांत होऊ द्या; तुमची क्षमता आणि आत्मविश्वास आपोआप परत येतील."
+      },
+      "hi": {
+        "meaning": "मेरे हाथ से गांडीव धनुष फिसल रहा है, त्वचा जल रही है, मैं स्थिर खड़ा रहने में भी असमर्थ हूँ और मेरा मन भ्रमित होकर घूम रहा है।",
+        "life_lesson": "जब मन में भावनात्मक उथल-पुथल मचती है, तो हमारे सबसे मजबूत हथियार भी हाथ से छूटने लगते हैं—जैसे अजेय गांडीव धनुष अर्जुन की पकड़ से फिसलने लगा। आपके पास चाहे कितनी भी योग्यता या प्रतिभा क्यों न हो, यदि मन घबराहट में घूम रहा है तो आप उसका उपयोग नहीं कर पाएंगे। बेचैनी की स्थिति में कभी कोई बड़ा फैसला न लें। पहले मन को शांत करें; आपका कौशल और आत्मविश्वास स्वतः लौट आएंगे।"
+      },
+      "audio": {
+        "en": "1_30_en.ogg",
+        "mr": "1_30_mr.ogg",
+        "hi": "1_30_hi.ogg"
+      }
+    },
+    {
+      "order_index": 31,
+      "chapter": 1,
+      "verse": 31,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "निमित्तानि च पश्यामि विपरीतानि केशव।\nन च श्रेयोऽनुपश्यामि हत्वा स्वजनमाहवे॥",
+      "en": {
+        "meaning": "O Keshava, I see only unfavorable omens ahead, and I foresee no good whatsoever in slaying my own kinsmen in this battle.",
+        "life_lesson": "Notice how Arjuna's fearful mind suddenly starts seeing 'bad omens' everywhere. Psychologically, whenever we want to avoid a hard responsibility, our brain starts inventing excuses, worst-case scenarios, and negative signs to justify backing out. In daily life, check whether an obstacle is truly a warning sign or just your own fear looking for an easy exit. Do not let anxious overthinking talk you out of doing what you know is right.",
+        "vocab": {
+          "word": "Omens",
+          "pronunciation": "OH-muhnz",
+          "meaning_mr": "शकुन / चिन्हे",
+          "meaning_hi": "शकुन / संकेत"
+        }
+      },
+      "mr": {
+        "meaning": "हे केशवा, मला सर्वत्र विपरीत लक्षणे दिसत आहेत आणि या युद्धात स्वतःच्याच आप्तेष्टांना मारून कोणतेही कल्याण होईल असे मला वाटत नाही.",
+        "life_lesson": "घाबरलेल्या मनाला सर्वत्र अपशकुन आणि वाईट चिन्हेच दिसू लागतात. मानसशास्त्रानुसार जेव्हा आपल्याला एखादी कठीण जबाबदारी टाळायची असते, तेव्हा आपले मन माघार घेण्यासाठी नवनवीन कारणे आणि भीतीदायक कल्पना शोधू लागते. आपल्या आयुष्यातही समोरील अडचण खरोखरच धोक्याची सूचना आहे की फक्त आपल्या मनाची भीती पळवाट शोधत आहे, हे तपासून पाहा. अतिविचाराला बळी पडून योग्य कर्तव्यापासून मागे हटू नका."
+      },
+      "hi": {
+        "meaning": "हे केशव, मुझे चारों ओर विपरीत लक्षण दिखाई दे रहे हैं और इस युद्ध में अपने ही स्वजनों को मारकर मुझे किसी भी कल्याण की संभावना नहीं दिखती।",
+        "life_lesson": "भयभीत मन को हर जगह अशुभ संकेत और नकारात्मक परिणाम ही नजर आने लगते हैं। जब भी हम किसी कठिन जिम्मेदारी से बचना चाहते हैं, तो हमारा दिमाग पीछे हटने के लिए तरह-तरह के बहाने और आशंकाएं गढ़ने लगता है। जीवन में भी यह जरूर परखें कि सामने दिख रही बाधा सचमुच कोई चेतावनी है या केवल आपका डर बच निकलने का रास्ता खोज रहा है। नकारात्मक कल्पनाओं के कारण अपने कर्तव्य से पीछे न हटें।"
+      },
+      "audio": {
+        "en": "1_31_en.ogg",
+        "mr": "1_31_mr.ogg",
+        "hi": "1_31_hi.ogg"
+      }
+    },
+    {
+      "order_index": 32,
+      "chapter": 1,
+      "verse": 32,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "न काङ्क्षे विजयं कृष्ण न च राज्यं सुखानि च।\nकिं नो राज्येन गोविन्द किं भोगैर्जीवितेन वा॥",
+      "en": {
+        "meaning": "O Krishna, I desire neither victory, nor a kingdom, nor any pleasures. O Govinda, of what use is a kingdom, luxuries, or even life itself to us?",
+        "life_lesson": "Arjuna swings from extreme anxiety straight into total renunciation: 'I don't want victory, wealth, or anything.' Be careful of fake detachment born from frustration. True spiritual maturity comes from calm strength, not from giving up because a task feels painful. In life, when a project, exam, or relationship gets tough, saying 'I don't care anymore' is often just disguised escapism. Stay steady, face the challenge honestly, and never confuse emotional burnout with wisdom.",
+        "vocab": {
+          "word": "Escapism",
+          "pronunciation": "ih-SKAY-piz-uhm",
+          "meaning_mr": "पळपुटेपणा",
+          "meaning_hi": "पलायनवाद / बचना"
+        }
+      },
+      "mr": {
+        "meaning": "हे कृष्णा, मला विजयाची इच्छा नाही, राज्य नको आणि कोणतीही सुखेही नकोत. हे गोविंदा, आम्हाला या राज्याचा, भोगांचा किंवा अगदी जगण्याचा तरी काय उपयोग?",
+        "life_lesson": "अर्जुन तीव्र चिंतेतून थेट वैराग्याच्या भाषेत बोलू लागतो—'मला विजय नको, राज्य नको.' नैराश्यातून आलेल्या अशा तात्पुरत्या वैराग्यापासून सावध राहिले पाहिजे. खरा त्याग शांत ताकदीतून येतो, काम कठीण वाटल्याने हार मानण्यातून नाही. आपल्या आयुष्यातही एखादा प्रकल्प, परीक्षा किंवा नाते कठीण होऊ लागले की 'मला काहीच नको' असे म्हणणे हा अनेकदा पळपुटेपणा असतो. थकवा आणि शहाणपण यातील फरक ओळखा आणि धैर्याने परिस्थिती हाताळा."
+      },
+      "hi": {
+        "meaning": "हे कृष्ण, मैं न तो विजय चाहता हूँ, न राज्य और न ही कोई सुख। हे गोविंद, हमें इस राज्य से, भोगों से या स्वयं जीवन से भी क्या प्रयोजन है?",
+        "life_lesson": "अर्जुन घबराहट के कारण अचानक वैराग्य की बातें करने लगता है कि उसे न जीत चाहिए और न सुख। निराशा और दबाव से उपजे ऐसे दिखावटी वैराग्य से सावधान रहना चाहिए। सच्चा संयम मानसिक शक्ति से आता है, कठिन जिम्मेदारी से भागने से नहीं। जीवन में भी जब कोई लक्ष्य, परीक्षा या रिश्ता चुनौतीपूर्ण होता है, तो 'मुझे कुछ नहीं चाहिए' कहना अक्सर पलायनवाद होता है। मानसिक थकान को विवेक समझने की भूल न करें।"
+      },
+      "audio": {
+        "en": "1_32_en.ogg",
+        "mr": "1_32_mr.ogg",
+        "hi": "1_32_hi.ogg"
+      }
+    },
+    {
+      "order_index": 33,
+      "chapter": 1,
+      "verse": 33,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "येषामर्थे काङ्क्षितं नो राज्यं भोगाः सुखानि च।\nत इमेऽवस्थिता युद्धे प्राणांस्त्यक्त्वा धनानि च॥",
+      "en": {
+        "meaning": "The very people for whose sake we desire a kingdom, enjoyments, and happiness are standing right here in battle, ready to give up their lives and wealth.",
+        "life_lesson": "Arjuna expresses a deeply relatable human truth here: success, money, and achievements feel empty if you have no loved ones left to share them with. That instinct is warm and noble—yet Arjuna forgets why this conflict began. The Kauravas refused every peaceful compromise and chose injustice. In life, treasure your relationships deeply, but remember that healthy relationships can never be built by surrendering truth and self-respect to bullies.",
+        "vocab": {
+          "word": "Compromise",
+          "pronunciation": "KOM-pruh-myz",
+          "meaning_mr": "तडजोड",
+          "meaning_hi": "समझौता"
+        }
+      },
+      "mr": {
+        "meaning": "ज्यांच्यासाठी आपण राज्य, भोग आणि सुखांची इच्छा करतो, तेच सर्वजण आपले प्राण आणि धन यांचा त्याग करण्यास तयार होऊन या युद्धात उभे राहिले आहेत.",
+        "life_lesson": "अर्जुन येथे एक अत्यंत संवेदनशील सत्य मांडतो—जर आनंद वाटून घ्यायला आपली माणसेच सोबत नसतील, तर यश, पैसा आणि सत्ता पोकळ वाटते. ही भावना नक्कीच चांगली आहे, पण हे युद्ध का सुरू झाले हे अर्जुन विसरतो. कौरवांनी शांततेची सर्व बोलणी नाकारून अन्यायाचा मार्ग निवडला होता. आयुष्यात नात्यांना नक्कीच जपा, पण अन्याय करणाऱ्यांसमोर सत्य आणि आत्मसन्मान गहाण ठेवून कधीही शांतता विकत घेता येत नाही."
+      },
+      "hi": {
+        "meaning": "जिनके लिए हम राज्य, भोग और सुखों की कामना करते हैं, वे ही सब लोग अपने प्राण और धन की आशा छोड़कर इस युद्ध में खड़े हैं।",
+        "life_lesson": "अर्जुन यहाँ एक बहुत गहरी मानवीय भावना प्रकट करते हैं—यदि खुशियां बांटने के लिए अपने लोग ही न रहें, तो सफलता, धन और पद अर्थहीन लगते हैं। यह संवेदना स्वाभाविक है, लेकिन अर्जुन यह भूल रहे हैं कि कौरवों ने शांति के हर प्रस्ताव को ठुकराकर अन्याय चुना था। जीवन में रिश्तों को अवश्य संजोकर रखें, पर याद रखें कि अन्याय के सामने सत्य और आत्मसम्मान को झुकाकर कभी स्थायी शांति नहीं बनाई जा सकती।"
+      },
+      "audio": {
+        "en": "1_33_en.ogg",
+        "mr": "1_33_mr.ogg",
+        "hi": "1_33_hi.ogg"
+      }
+    },
+    {
+      "order_index": 34,
+      "chapter": 1,
+      "verse": 34,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "आचार्याः पितरः पुत्रास्तथैव च पितामहाः।\nमातुलाः श्वशुराः पौत्राः श्यालाः सम्बन्धिनस्तथा॥",
+      "en": {
+        "meaning": "Teachers, fathers, sons, as well as grandfathers, maternal uncles, fathers-in-law, grandsons, brothers-in-law, and other close relatives are all standing here.",
+        "life_lesson": "Notice how Arjuna keeps listing relationship labels one after another—teachers, uncles, in-laws, relatives. The more he repeats these labels, the heavier his emotional paralysis grows. In everyday life, when we obsess over titles, past favors, or social labels instead of looking at current actions and ethics, our judgment gets trapped. Respect everyone's role in your life, but never let a social title blind you from distinguishing right behavior from wrong behavior.",
+        "vocab": {
+          "word": "Paralysis",
+          "pronunciation": "puh-RAL-uh-sis",
+          "meaning_mr": "निष्क्रियता / स्तब्धता",
+          "meaning_hi": "जड़ता / निष्क्रियता"
+        }
+      },
+      "mr": {
+        "meaning": "गुरू, काका, पुत्र, तसेच आजोबा, मामा, सासरे, नातू, मेहुणे आणि इतर सर्व नातेवाईक येथे समोर उभे आहेत.",
+        "life_lesson": "अर्जुन पुन्हा पुन्हा नात्यांची नावे मोजत राहतो—गुरू, मामा, सासरे, नातेवाईक. जितका जास्त वेळ तो या नात्यांचा विचार करतो, तितकाच त्याचा मानसिक गोंधळ वाढत जातो. आपल्या आयुष्यातही जेव्हा आपण समोरच्या व्यक्तीचे आजचे वागणे न पाहता फक्त जुने उपकार किंवा नात्यांची लेबले पाहत राहतो, तेव्हा आपली निर्णयक्षमता अडकून पडते. प्रत्येकाच्या नात्याचा आदर करा, पण कोणत्याही पदामुळे किंवा नात्यामुळे चूक आणि बरोबर यातील फरक विसरू नका."
+      },
+      "hi": {
+        "meaning": "गुरुजन, चाचा-ताऊ, पुत्र, तथा दादा, मामा, ससुर, पौत्र, साले और अन्य सभी संबंधी यहाँ युद्ध के लिए खड़े हैं।",
+        "life_lesson": "अर्जुन बार-बार रिश्तों के नाम दोहरा रहे हैं—गुरु, मामा, ससुर, संबंधी। वे जितना अधिक इन संबंधों को गिनते हैं, उतना ही उनका मन कर्तव्य से भटकता जाता है। जीवन में भी जब हम किसी व्यक्ति के वर्तमान कर्मों को देखने के बजाय केवल पुराने संबंधों या पदों में उलझे रहते हैं, तो सही फैसला नहीं ले पाते। हर रिश्ते का सम्मान करें, लेकिन किसी भी पद या संबंध के मोह में सही और गलत का विवेक न खोएं।"
+      },
+      "audio": {
+        "en": "1_34_en.ogg",
+        "mr": "1_34_mr.ogg",
+        "hi": "1_34_hi.ogg"
+      }
+    },
+    {
+      "order_index": 35,
+      "chapter": 1,
+      "verse": 35,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "एतान्न हन्तुमिच्छामि घ्नतोऽपि मधुसूदन।\nअपि त्रैलोक्यराज्यस्य हेतोः किं नु महीकृते॥",
+      "en": {
+        "meaning": "O Madhusudana, even if they are prepared to slay me, I do not wish to kill them—not even for sovereignty over all three worlds, let alone for this earth.",
+        "life_lesson": "Arjuna calls Krishna 'Madhusudana'—the slayer of the demon Madhu—while refusing to fight injustice himself! Without realizing it, Arjuna is contradicting himself. Krishna destroyed evil forces to protect innocent people, yet Arjuna thinks refusing to resist evil makes him noble. In daily life, tolerating cruelty or corruption when you have the duty to stop it is not virtue—it simply encourages more harm. Standing up against wrong is an act of protection, not hatred.",
+        "vocab": {
+          "word": "Sovereignty",
+          "pronunciation": "SOV-rin-tee",
+          "meaning_mr": "सार्वभौम सत्ता / अधिपत्य",
+          "meaning_hi": "संप्रभुता / आधिपत्य"
+        }
+      },
+      "mr": {
+        "meaning": "हे मधुसूदना, जरी हे लोक मला मारण्यास तयार झाले तरी मला यांना मारायचे नाही—तिन्ही लोकांच्या राज्यासाठीही नाही, मग या पृथ्वीच्या राज्याची तर गोष्टच दूर.",
+        "life_lesson": "येथे अर्जुन श्रीकृष्णांना 'मधुसूदन' म्हणजे मधु नावाच्या राक्षसाचा वध करणारे असे संबोधतो, पण स्वतः अन्यायाविरुद्ध लढण्यास नकार देतो. नकळत अर्जुन स्वतःच्याच विचारांशी विसंगत वागत आहे. श्रीकृष्णांनी निष्पाप लोकांच्या रक्षणासाठी दुष्ट शक्तींचा नाश केला, तर अर्जुनाला वाटते की अन्याय सहन करणे म्हणजेच मोठेपणा आहे. आपल्या आयुष्यातही जेव्हा अन्याय थांबवण्याची आपली जबाबदारी असते, तेव्हा गप्प बसणे हा सद्गुण नसून अन्यायाला खतपाणी घालणे ठरते."
+      },
+      "hi": {
+        "meaning": "हे मधुसूदन, यदि ये लोग मुझे मार भी डालें तो भी मैं इन्हें मारना नहीं चाहता—तीनों लोकों के राज्य के लिए भी नहीं, फिर इस पृथ्वी के राज्य के लिए तो कहना ही क्या।",
+        "life_lesson": "यहाँ अर्जुन श्रीकृष्ण को 'मधुसूदन' अर्थात मधु राक्षस का वध करने वाला कहकर पुकारते हैं, और स्वयं अधर्म से लड़ने से मना कर रहे हैं। अनजाने में अर्जुन स्वयं विरोधाभास में फंस गए हैं। कृष्ण ने निर्दोष लोगों की रक्षा के लिए अन्याय का अंत किया था, जबकि अर्जुन सोचते हैं कि बुराई को न रोकना ही श्रेष्ठता है। जीवन में भी जब अन्याय रोकने का कर्तव्य आपका हो, तो चुप रहना सद्गुण नहीं बल्कि गलत को बढ़ावा देना होता है।"
+      },
+      "audio": {
+        "en": "1_35_en.ogg",
+        "mr": "1_35_mr.ogg",
+        "hi": "1_35_hi.ogg"
+      }
+    },
+    {
+      "order_index": 36,
+      "chapter": 1,
+      "verse": 36,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "निहत्य धार्तराष्ट्रान्नः का प्रीतिः स्याज्जनार्दन।\nपापमेवाश्रयेदस्मान्हत्वैतानाततायिनः॥",
+      "en": {
+        "meaning": "O Janardana, what joy could we possibly find by slaying the sons of Dhritarashtra? Only sin would cling to us if we killed these aggressors.",
+        "life_lesson": "Notice the Sanskrit word 'Atatayinah,' which literally means violent aggressors who commit arson, poisoning, or theft of land. Arjuna admits the Kauravas are aggressors, yet claims stopping them will bring sin! When fear clouds our mind, we start bending moral rules to justify avoiding our duty. In real life, holding people accountable for harmful actions is not cruelty—it is necessary for safety and justice. Never let guilt stop you from upholding fair boundaries.",
+        "vocab": {
+          "word": "Aggressors",
+          "pronunciation": "uh-GRES-erz",
+          "meaning_mr": "आक्रमक / अत्याचारी लोक",
+          "meaning_hi": "आक्रमणकारी / अत्याचारी"
+        }
+      },
+      "mr": {
+        "meaning": "हे जनार्दना, धृतराष्ट्राच्या पुत्रांना मारून आम्हाला कोणता आनंद मिळणार? या आततायी लोकांना मारल्यास आम्हाला केवळ पापच लागेल.",
+        "life_lesson": "येथे अर्जुनाने कौरवांसाठी 'आततायी' हा शब्द वापरला आहे, ज्याचा अर्थ घर जाळणारे, विष देणारे आणि जमीन बळकावणारे अत्याचारी असा होतो. कौरव अत्याचारी आहेत हे मान्य करूनही अर्जुन म्हणतो की त्यांना शिक्षा दिल्यास पाप लागेल! जेव्हा मनात भीती असते, तेव्हा माणूस कर्तव्य टाळण्यासाठी नैतिकतेचे चुकीचे अर्थ लावतो. आयुष्यात चुकीच्या वागणाऱ्यांना जबाबदार धरणे म्हणजे क्रूरता नव्हे, तर न्याय आणि सुरक्षिततेसाठी ते अत्यंत गरजेचे असते."
+      },
+      "hi": {
+        "meaning": "हे जनार्दन, धृतराष्ट्र के पुत्रों को मारकर हमें क्या प्रसन्नता होगी? इन आततायियों को मारने से तो हमें केवल पाप ही लगेगा।",
+        "life_lesson": "यहाँ अर्जुन स्वयं कौरवों को 'आततायी' कह रहे हैं, जिसका अर्थ है आग लगाने वाले, विष देने वाले और भूमि हड़पने वाले अपराधी। यह स्वीकार करने के बावजूद कि वे अत्याचारी हैं, अर्जुन कहते हैं कि उन्हें दंड देने से पाप लगेगा। जब मन घबराया होता है, तो इंसान कर्तव्य से बचने के लिए नियमों की गलत व्याख्या करने लगता है। जीवन में भी गलत व्यवहार करने वालों को जवाबदेह ठहराना क्रूरता नहीं, बल्कि न्याय और व्यवस्था की रक्षा के लिए आवश्यक है।"
+      },
+      "audio": {
+        "en": "1_36_en.ogg",
+        "mr": "1_36_mr.ogg",
+        "hi": "1_36_hi.ogg"
+      }
+    },
+    {
+      "order_index": 37,
+      "chapter": 1,
+      "verse": 37,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "तस्मान्नार्हा वयं हन्तुं धार्तराष्ट्रान्स्वबान्धवान्।\nस्वजनं हि कथं हत्वा सुखिनः स्याम माधव॥",
+      "en": {
+        "meaning": "Therefore, it is not right for us to slay the sons of Dhritarashtra, our own relatives. For how could we ever be happy, O Madhava, after killing our own kinsmen?",
+        "life_lesson": "Look at Arjuna's main question: 'How could we ever be happy?' Notice how he shifts the goal from doing what is right to chasing personal emotional comfort. In life, many important duties—such as speaking an uncomfortable truth, disciplining a child, or ending a toxic habit—do not feel pleasant in the moment. If you choose your actions purely based on what feels comfortable right now, you sacrifice long-term peace and integrity.",
+        "vocab": {
+          "word": "Integrity",
+          "pronunciation": "in-TEG-rih-tee",
+          "meaning_mr": "प्रामाणिकपणा / सचोटी",
+          "meaning_hi": "ईमानदारी / सत्यनिष्ठा"
+        }
+      },
+      "mr": {
+        "meaning": "म्हणूनच आपलेच बांधव असलेल्या धृतराष्ट्राच्या पुत्रांना मारणे आम्हाला शोभत नाही. हे माधवा, स्वतःच्याच स्वजनांचा वध करून आम्ही सुखी कसे राहू शकू?",
+        "life_lesson": "अर्जुनाचा मुख्य प्रश्न पाहा—'आम्ही सुखी कसे राहू शकू?' येथे तो योग्य कर्तव्यापेक्षा स्वतःच्या तात्पुरत्या मानसिक आरामाचा विचार करू लागतो. आपल्या आयुष्यातही अनेक महत्त्वाची कर्तव्ये—जसे की कटू सत्य बोलणे, मुलांना शिस्त लावणे किंवा वाईट सवय सोडणे—त्या क्षणी सुखद वाटत नाहीत. जर आपण फक्त आजच्या सोयीचा विचार करून निर्णय घेतले, तर दीर्घकालीन शांती आणि प्रामाणिकपणा धोक्यात येतो."
+      },
+      "hi": {
+        "meaning": "इसलिए अपने ही बंधु धृतराष्ट्र के पुत्रों को मारना हमारे लिए उचित नहीं है। हे माधव, अपने ही स्वजनों को मारकर हम सुखी कैसे हो सकते हैं?",
+        "life_lesson": "अर्जुन के प्रश्न पर ध्यान दीजिए—'हम सुखी कैसे हो सकते हैं?' यहाँ वे सही कर्तव्य करने के बजाय अपने तात्कालिक भावनात्मक आराम को प्राथमिकता देने लगते हैं। जीवन में भी कई जरूरी कर्तव्य—जैसे कड़वा सच बोलना, अनुशासन बनाए रखना या गलत आदत छोड़ना—उस पल सुखद नहीं लगते। यदि आप केवल वर्तमान सुविधा के आधार पर फैसले लेंगे, तो दीर्घकालीन शांति और सत्यनिष्ठा खो बैठेंगे।"
+      },
+      "audio": {
+        "en": "1_37_en.ogg",
+        "mr": "1_37_mr.ogg",
+        "hi": "1_37_hi.ogg"
+      }
+    },
+    {
+      "order_index": 38,
+      "chapter": 1,
+      "verse": 38,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "यद्यप्येते न पश्यन्ति लोभोपहतचेतसः।\nकुलक्षयकृतं दोषं मित्रद्रोहे च पातकम्॥",
+      "en": {
+        "meaning": "Even though these men, with their minds clouded by greed, see no wrong in destroying a family and no sin in betraying friends...",
+        "life_lesson": "Arjuna identifies the root cause of the Kauravas' destructive behavior: their minds were blinded by greed. Greed does not just make someone want more money or power—it numbs their conscience so they stop seeing how their actions hurt friends and family. Watch out for unchecked greed in your own life, whether for wealth, status, or praise. The moment ambition blinds you to fairness and loyalty, it quietly destroys your peace and relationships.",
+        "vocab": {
+          "word": "Greed",
+          "pronunciation": "GREED",
+          "meaning_mr": "लोभ / हाव",
+          "meaning_hi": "लालच / लोभ"
+        }
+      },
+      "mr": {
+        "meaning": "जरी लोभाने बुद्धी भ्रष्ट झाल्यामुळे या लोकांना कुळाचा नाश करण्यातील दोष आणि मित्रद्रोहातील पाप दिसत नसले तरी...",
+        "life_lesson": "कौरवांच्या विनाशकारी वागण्याचे मूळ कारण अर्जुन येथे सांगतो—लोभाने त्यांची विचारशक्ती नष्ट झाली आहे. लोभ माणसाला फक्त जास्त पैसा किंवा सत्तेची हाव देत नाही, तर त्याची संवेदनशीलताही मारून टाकतो, ज्यामुळे त्याला आपल्या वागण्याने मित्र आणि कुटुंबाचे होणारे नुकसान दिसत नाही. आपल्या आयुष्यातही पैसा, पद किंवा प्रसिद्धीच्या अतिलोभापासून सावध राहा; कारण लोभ न्यायाची दृष्टी आंधळी करतो."
+      },
+      "hi": {
+        "meaning": "यद्यपि लोभ से बुद्धि भ्रष्ट हो जाने के कारण ये लोग कुल के नाश से होने वाले दोष और मित्रद्रोह के पाप को नहीं देख पा रहे हैं...",
+        "life_lesson": "अर्जुन यहाँ कौरवों के विनाशकारी व्यवहार की असली जड़ बताते हैं—लालच ने उनकी बुद्धि को अंधा कर दिया है। लालच केवल अधिक धन या सत्ता की भूख नहीं जगाता, बल्कि इंसान की अंतरात्मा को सुन्न कर देता है जिससे उसे अपनों को होने वाला नुकसान दिखाई नहीं देता। अपने जीवन में भी धन, पद या प्रशंसा के अंधे लालच से बचें; जिस क्षण महत्वाकांक्षा न्याय को भूल जाती है, वह रिश्तों को नष्ट कर देती है।"
+      },
+      "audio": {
+        "en": "1_38_en.ogg",
+        "mr": "1_38_mr.ogg",
+        "hi": "1_38_hi.ogg"
+      }
+    },
+    {
+      "order_index": 39,
+      "chapter": 1,
+      "verse": 39,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "कथं न ज्ञेयमस्माभिः पापादस्मान्निवर्तितुम्।\nकुलक्षयकृतं दोषं प्रपश्यद्भिर्जनार्दन॥",
+      "en": {
+        "meaning": "Why should we, who clearly see the evil in destroying a family, not know enough to turn away from this sin, O Janardana?",
+        "life_lesson": "Arjuna makes a sharp point here that still applies to everyday life: when someone else acts foolishly out of greed or anger, you should not mirror their behavior. Having higher awareness means holding yourself to a higher ethical standard rather than sinking to someone else's level. In daily arguments or workplace conflicts, never excuse bad behavior by saying 'they started it.' Let your own wisdom—not someone else's flaws—guide your conduct.",
+        "vocab": {
+          "word": "Conduct",
+          "pronunciation": "KON-dukt",
+          "meaning_mr": "वर्तन / आचरण",
+          "meaning_hi": "आचरण / व्यवहार"
+        }
+      },
+      "mr": {
+        "meaning": "हे जनार्दना, कुळाच्या नाशामुळे होणारा दोष स्पष्टपणे दिसत असतानाही आपण या पापापासून दूर राहण्याचा विचार का करू नये?",
+        "life_lesson": "अर्जुन येथे एक महत्त्वाचा विचार मांडतो—जेव्हा समोरची व्यक्ती लोभ किंवा रागामुळे चुकीचे वागत असते, तेव्हा आपणही त्यांच्यासारखेच वागू नये. अधिक समजदार असण्याचा अर्थ असा की इतरांच्या पातळीवर न उतरता आपण आपली नैतिक पातळी उंच ठेवावी. दैनंदिन वादांमध्ये किंवा ऑफिसमधील संघर्षांत 'त्यांनी आधी सुरुवात केली' असे म्हणून चुकीचे वागणे समर्थनीय ठरत नाही. तुमचे आचरण नेहमी स्वतःच्या विवेकाने ठरवा."
+      },
+      "hi": {
+        "meaning": "हे जनार्दन, कुल के नाश से होने वाले दोष को स्पष्ट रूप से जानने वाले हम लोगों को इस पाप से बचने का विचार क्यों नहीं करना चाहिए?",
+        "life_lesson": "अर्जुन यहाँ एक महत्वपूर्ण सिद्धांत रखते हैं—जब दूसरा व्यक्ति लालच या क्रोध में गलत व्यवहार कर रहा हो, तो हमें उसकी नकल नहीं करनी चाहिए। अधिक समझदार होने का अर्थ है कि किसी के स्तर तक नीचे गिरने के बजाय अपने नैतिक मानदंड ऊंचे रखें। रोजमर्रा के विवादों में 'पहले उन्होंने शुरू किया' कहकर गलत व्यवहार को सही नहीं ठहराया जा सकता। दूसरों की कमियों के बजाय अपने विवेक से अपना आचरण तय करें।"
+      },
+      "audio": {
+        "en": "1_39_en.ogg",
+        "mr": "1_39_mr.ogg",
+        "hi": "1_39_hi.ogg"
+      }
+    },
+    {
+      "order_index": 40,
+      "chapter": 1,
+      "verse": 40,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "कुलक्षये प्रणश्यन्ति कुलधर्माः सनातनाः।\nधर्मे नष्टे कुलं कृत्स्नमधर्मोऽभिभवत्युत॥",
+      "en": {
+        "meaning": "When a family is destroyed, its timeless family traditions and values perish; and when values perish, lawlessness overwhelms the entire family.",
+        "life_lesson": "Arjuna highlights an important social truth: healthy family values and ethical habits are passed down from one generation to the next like a protective shield. When elders neglect integrity, honesty, and mutual respect, younger generations lose their moral compass and disorder takes over. In your own home today, the values you practice—how you speak, keep promises, and treat others—become the invisible culture that shapes your children and future generations.",
+        "vocab": {
+          "word": "Lawlessness",
+          "pronunciation": "LAW-lis-nis",
+          "meaning_mr": "अराजकता / अधर्म",
+          "meaning_hi": "अराजकता / अधर्म"
+        }
+      },
+      "mr": {
+        "meaning": "कुळाचा नाश झाल्यावर पिढ्यानपिढ्या चालत आलेले कुलधर्म नष्ट होतात, आणि धर्म नष्ट झाल्यावर संपूर्ण कुळावर अधर्म आणि अराजकता पसरते.",
+        "life_lesson": "अर्जुन येथे एक महत्त्वाचे सामाजिक सत्य सांगतो—चांगले कौटुंबिक संस्कार आणि नैतिक मूल्ये एका पिढीकडून पुढच्या पिढीकडे संरक्षक कवचासारखी जात असतात. जेव्हा मोठी माणसे प्रामाणिकपणा, आदर आणि शिस्त सोडून देतात, तेव्हा पुढच्या पिढीचा आधार सुटतो आणि गोंधळ निर्माण होतो. आज तुमच्या घरात तुम्ही जसे बोलता, वचने पाळता आणि इतरांशी वागता, तीच मूल्ये तुमच्या पुढच्या पिढीचे भविष्य घडवत असतात."
+      },
+      "hi": {
+        "meaning": "कुल के नाश होने पर सनातन कुल-परंपराएं नष्ट हो जाती हैं, और धर्म के नष्ट होने पर पूरे कुल में अधर्म फैल जाता है।",
+        "life_lesson": "अर्जुन यहाँ एक गहरे सामाजिक सत्य की ओर संकेत करते हैं—अच्छे पारिवारिक संस्कार और नैतिक मूल्य एक पीढ़ी से दूसरी पीढ़ी तक सुरक्षा कवच की तरह जाते हैं। जब बड़े लोग ईमानदारी, मर्यादा और आपसी सम्मान छोड़ देते हैं, तो नई पीढ़ी दिशाहीन हो जाती है। आज आप अपने घर में जिस तरह बोलते हैं, वादे निभाते हैं और दूसरों से व्यवहार करते हैं, वही संस्कार आने वाली पीढ़ियों की नींव बनते हैं।"
+      },
+      "audio": {
+        "en": "1_40_en.ogg",
+        "mr": "1_40_mr.ogg",
+        "hi": "1_40_hi.ogg"
+      }
+    },
+    {
+      "order_index": 41,
+      "chapter": 1,
+      "verse": 41,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अधर्माभिभवात्कृष्ण प्रदुष्यन्ति कुलस्त्रियः।\nस्त्रीषु दुष्टासु वार्ष्णेय जायते वर्णसङ्करः॥",
+      "en": {
+        "meaning": "O Krishna, when lawlessness prevails, the stability and dignity of women in the family suffer, leading to deep social disorder and confusion of values.",
+        "life_lesson": "Arjuna points out a timeless reality of any society or household: whenever moral standards collapse and men act recklessly, women and families bear the heaviest burden of instability. Look back at what happened to Draupadi when the Kuru elders stayed silent against injustice. Respecting, protecting, and upholding the dignity of women is the true measure of a healthy family and civilized society.",
+        "vocab": {
+          "word": "Stability",
+          "pronunciation": "stuh-BIL-ih-tee",
+          "meaning_mr": "स्थैर्य / सुरक्षितता",
+          "meaning_hi": "स्थिरता / सुरक्षा"
+        }
+      },
+      "mr": {
+        "meaning": "हे कृष्णा, अधर्म वाढल्यावर कुटुंबातील स्त्रियांची सुरक्षितता आणि प्रतिष्ठा धोक्यात येते, ज्यामुळे समाजात मोठी अस्थिरता आणि मूल्यांची गल्लत निर्माण होते.",
+        "life_lesson": "कोणत्याही समाजाचे किंवा कुटुंबाचे एक शाश्वत सत्य अर्जुन येथे मांडतो—जेव्हा नैतिक मूल्ये ढासळतात आणि अविचारी संघर्ष वाढतो, तेव्हा त्याची सर्वात मोठी झळ कुटुंबातील स्त्रियांना आणि घराच्या स्थैर्याला बसते. कौरव सभेत अन्यायाविरुद्ध गप्प बसल्यामुळे द्रौपदीचा कसा अपमान झाला होता, हे आपण पाहिलेच आहे. स्त्रियांचा आदर, सुरक्षितता आणि सन्मान जपणे हीच कोणत्याही सुसंस्कृत कुटुंबाची खरी ओळख असते."
+      },
+      "hi": {
+        "meaning": "हे कृष्ण, अधर्म के बढ़ जाने पर परिवार की स्त्रियों की मर्यादा और सुरक्षा संकट में पड़ जाती है, जिससे समाज में अव्यवस्था और मूल्यों का भ्रम उत्पन्न होता है।",
+        "life_lesson": "अर्जुन यहाँ समाज और परिवार की एक शाश्वत सच्चाई बताते हैं—जब नैतिक नियम टूटते हैं और समाज में अराजकता बढ़ती है, तो उसका सबसे गहरा असर महिलाओं की सुरक्षा और परिवार की स्थिरता पर पड़ता है। कौरव सभा में अन्याय के विरुद्ध मौन रहने का परिणाम द्रौपदी के अपमान के रूप में सामने आया था। स्त्रियों का सम्मान, सुरक्षा और गरिमा बनाए रखना ही किसी भी सभ्य परिवार और समाज की असली पहचान है।"
+      },
+      "audio": {
+        "en": "1_41_en.ogg",
+        "mr": "1_41_mr.ogg",
+        "hi": "1_41_hi.ogg"
+      }
+    },
+    {
+      "order_index": 42,
+      "chapter": 1,
+      "verse": 42,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "सङ्करो नरकायैव कुलघ्नानां कुलस्य च।\nपतन्ति पितरो ह्येषां लुप्तपिण्डोदकक्रियाः॥",
+      "en": {
+        "meaning": "Such social disorder brings ruin both to those who destroy the family and to the family itself, as ancestors are forgotten and sacred duties of gratitude are neglected.",
+        "life_lesson": "Notice what Arjuna warns happens when values break down: people stop honoring their ancestors and forget those who sacrificed to build their lives. In modern life, when we become overly self-centered, we often forget the parents, teachers, and elders whose hard work gave us our opportunities. Practicing daily gratitude and remembering our roots keeps us grounded, humble, and responsible.",
+        "vocab": {
+          "word": "Gratitude",
+          "pronunciation": "GRAT-ih-tood",
+          "meaning_mr": "कृतज्ञता",
+          "meaning_hi": "कृतज्ञता / आभार"
+        }
+      },
+      "mr": {
+        "meaning": "अशी अव्यवस्था कुळाचा नाश करणाऱ्यांसाठी आणि संपूर्ण कुळासाठी विनाशकारी ठरते; कारण पूर्वजांचे स्मरण आणि कृतज्ञतेची कर्तव्ये लुप्त होतात.",
+        "life_lesson": "मूल्यांचा ऱ्हास झाल्यावर काय घडते याचा इशारा अर्जुन देतो—लोक आपल्या पूर्वजांचा आणि ज्यांनी त्यांच्यासाठी त्याग केला त्यांचा विसर पाडतात. आधुनिक आयुष्यातही जेव्हा आपण फक्त स्वतःचाच विचार करू लागतो, तेव्हा ज्या आई-वडिलांनी, शिक्षकांनी आणि वडीलधाऱ्यांनी आपल्याला घडवले त्यांची आपण उपेक्षा करतो. रोज कृतज्ञता बाळगणे आणि आपली मुळे लक्षात ठेवणे माणसाला नम्र आणि जबाबदार बनवते."
+      },
+      "hi": {
+        "meaning": "ऐसी अव्यवस्था कुल का नाश करने वालों और पूरे कुल के लिए विनाशकारी होती है, क्योंकि पूर्वजों के प्रति कृतज्ञता और कर्तव्य की परंपराएं समाप्त हो जाती हैं।",
+        "life_lesson": "अर्जुन चेतावनी देते हैं कि जब संस्कार टूटते हैं, तो लोग अपने पूर्वजों और बड़ों के त्याग को भूलने लगते हैं। आज के दौर में भी जब इंसान केवल स्वार्थ में डूब जाता है, तो वह उन माता-पिता, गुरुओं और बुजुर्गों को भूल जाता है जिनकी मेहनत से उसे आगे बढ़ने का अवसर मिला। प्रतिदिन कृतज्ञता का भाव रखना और अपनी जड़ों से जुड़े रहना हमें विनम्र और जिम्मेदार बनाता है।"
+      },
+      "audio": {
+        "en": "1_42_en.ogg",
+        "mr": "1_42_mr.ogg",
+        "hi": "1_42_hi.ogg"
+      }
+    },
+    {
+      "order_index": 43,
+      "chapter": 1,
+      "verse": 43,
+      "is_bundled": true,
+      "theme": "conch_thunder",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "दोषैरेतैः कुलघ्नानां वर्णसङ्करकारकैः।\nउत्साद्यन्ते जातिधर्माः कुलधर्माश्च शाश्वताः॥",
+      "en": {
+        "meaning": "By these misdeeds of those who ruin families and create social disorder, age-old community duties and eternal family virtues are uprooted.",
+        "life_lesson": "Look at how destructive choices ripple outward: one reckless leader's stubbornness does not just hurt them—it uproots healthy traditions that took generations to build. In real life, trust, reputation, and good habits take years of patient effort to grow, yet one moment of arrogance or dishonesty can uproot them overnight. Protect the good standards in your life and workplace before reckless shortcuts tear them down.",
+        "vocab": {
+          "word": "Uprooted",
+          "pronunciation": "uhp-ROO-tid",
+          "meaning_mr": "मुळासकट उखडले जाणे",
+          "meaning_hi": "जड़ से उखड़ जाना"
+        }
+      },
+      "mr": {
+        "meaning": "कुळाचा नाश करणाऱ्या आणि अव्यवस्था निर्माण करणाऱ्या या दोषांमुळे पिढ्यानपिढ्या चालत आलेले सामाजिक कर्तव्य आणि शाश्वत कुलधर्म मुळासकट उखडले जातात.",
+        "life_lesson": "चुकीच्या निर्णयांचे परिणाम किती दूरवर जातात हे येथे दिसते—एका हट्टी नेत्याच्या अविचाराने अनेक पिढ्यांनी जपलेले चांगले संस्कार नष्ट होतात. आपल्या आयुष्यातही विश्वास, प्रतिष्ठा आणि चांगल्या सवयी घडवायला वर्षे लागतात, पण अहंकार किंवा अप्रामाणिकपणाचा एक क्षण सर्व काही उध्वस्त करू शकतो. शॉर्टकटच्या नादात आपल्या आयुष्यातील आणि कामाच्या ठिकाणची चांगली मूल्ये कधीही नष्ट होऊ देऊ नका."
+      },
+      "hi": {
+        "meaning": "कुल का नाश करने वालों के इन दोषों और अव्यवस्था के कारण युगों से चले आ रहे सामाजिक कर्तव्य और शाश्वत पारिवारिक धर्म जड़ से नष्ट हो जाते हैं।",
+        "life_lesson": "गलत फैसलों का असर कितना व्यापक होता है, यह श्लोक यही दिखाता है—एक जिद्दी व्यक्ति का अहंकार उन अच्छे मूल्यों को भी उखाड़ देता है जिन्हें बनने में पीढ़ियां लगी थीं। जीवन में भी विश्वास, सम्मान और अच्छे संस्कार बनाने में वर्षों की मेहनत लगती है, लेकिन बेईमानी या अहंकार का एक पल सब कुछ नष्ट कर सकता है। तात्कालिक लाभ के लिए अपने जीवन के श्रेष्ठ सिद्धांतों से कभी समझौता न करें।"
+      },
+      "audio": {
+        "en": "1_43_en.ogg",
+        "mr": "1_43_mr.ogg",
+        "hi": "1_43_hi.ogg"
+      }
+    },
+    {
+      "order_index": 44,
+      "chapter": 1,
+      "verse": 44,
+      "is_bundled": true,
+      "theme": "dharma_indigo",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "उत्सन्नकुलधर्माणां मनुष्याणां जनार्दन।\nनरकेऽनियतं वासो भवतीत्यनुशुश्रुम॥",
+      "en": {
+        "meaning": "O Janardana, we have heard from elders that those whose family values and moral duties are destroyed dwell in misery for a long, uncertain time.",
+        "life_lesson": "Notice the words 'we have heard': Arjuna is quoting textbook rules from memory to avoid facing the present reality in front of him. Even wise sayings can be misused when we quote them out of context to excuse inaction. In daily life, living without ethical boundaries truly does create a personal hell of anxiety, broken trust, and regret—which is exactly why protecting justice matters, not running away from it.",
+        "vocab": {
+          "word": "Misery",
+          "pronunciation": "MIZ-uh-ree",
+          "meaning_mr": "तीव्र दुःख / यातना",
+          "meaning_hi": "कष्ट / यंत्रणा"
+        }
+      },
+      "mr": {
+        "meaning": "हे जनार्दना, ज्यांचे कुलधर्म आणि नैतिक मूल्ये नष्ट झाली आहेत, अशा मनुष्यांचा अनिश्चित काळापर्यंत नरकात वास होतो असे आम्ही वडीलधाऱ्यांकडून ऐकले आहे.",
+        "life_lesson": "येथे 'आम्ही ऐकले आहे' हे शब्द महत्त्वाचे आहेत—समोरील कठीण वास्तव टाळण्यासाठी अर्जुन जुन्या ऐकीव नियमांचा आधार घेत आहे. संदर्भ सोडून वापरलेले शहाणपणाचे विचारही अनेकदा कर्तव्य टाळण्याचे निमित्त बनतात. अर्थात हे नक्कीच खरे आहे की नैतिक मूल्यांशिवाय जगल्याने आयुष्यात चिंता, अविश्वास आणि पश्चात्तापाचा नरक तयार होतो—आणि म्हणूनच न्यायाचे रक्षण करणे गरजेचे असते, त्यापासून पळून जाणे नव्हे."
+      },
+      "hi": {
+        "meaning": "हे जनार्दन, हमने सुना है कि जिन मनुष्यों के कुलधर्म और नैतिक मूल्य नष्ट हो जाते हैं, उनका अनिश्चित काल तक नरक में वास होता है।",
+        "life_lesson": "यहाँ 'हमने सुना है' शब्दों पर ध्यान दीजिए—सामने खड़ी कठिन परिस्थिति से बचने के लिए अर्जुन सुनी-सुनाई बातों का सहारा ले रहे हैं। बिना संदर्भ के दोहराए गए सिद्धांत भी कई बार कर्तव्य से बचने का बहाना बन जाते हैं। यह बात सच है कि नैतिक मर्यादाओं के बिना जीने से जीवन में अशांति, अविश्वास और पछतावे का नरक बनता है—और इसीलिए न्याय की रक्षा के लिए खड़ा होना जरूरी है, न कि उससे मुंह मोड़ना।"
+      },
+      "audio": {
+        "en": "1_44_en.ogg",
+        "mr": "1_44_mr.ogg",
+        "hi": "1_44_hi.ogg"
+      }
+    },
+    {
+      "order_index": 45,
+      "chapter": 1,
+      "verse": 45,
+      "is_bundled": true,
+      "theme": "kurukshetra_dawn",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "अहो बत महत्पापं कर्तुं व्यवसिता वयम्।\nयद्राज्यसुखलोभेन हन्तुं स्वजनमुद्यताः॥",
+      "en": {
+        "meaning": "Alas, how tragic that we have resolved to commit a great sin, prepared to slay our own kinsmen out of greed for royal pleasures!",
+        "life_lesson": "Look at how Arjuna falsely accuses himself of fighting 'out of greed for royal pleasures.' In truth, Yudhishthira had offered to settle for just five tiny villages to avoid war, and Duryodhana refused even that! When self-doubt spirals out of control, we start judging ourselves unfairly and questioning our own clean motives. Never let temporary panic make you doubt your honest intentions.",
+        "vocab": {
+          "word": "Motives",
+          "pronunciation": "MOH-tivz",
+          "meaning_mr": "हेतू / उद्देश",
+          "meaning_hi": "उद्देश्य / इरादे"
+        }
+      },
+      "mr": {
+        "meaning": "अरेरे, किती मोठे दुःख आहे की राजसुखाच्या लोभाने आपण आपल्याच स्वजनांना मारण्यासाठी सज्ज होऊन महापाप करण्यास निघालो आहोत!",
+        "life_lesson": "अर्जुन येथे स्वतःवरच खोटा आरोप करतो की ते 'राजसुखाच्या लोभाने' लढत आहेत. प्रत्यक्षात युद्ध टाळण्यासाठी युधिष्ठिराने फक्त पाच गावे मागितली होती, पण दुर्योधनाने तीही नाकारली होती! जेव्हा मनात अतिशय शंका निर्माण होते, तेव्हा माणूस स्वतःच्याच स्वच्छ हेतूंवर संशय घेऊ लागतो. तात्पुरत्या घबराटीमुळे तुमच्या प्रामाणिक उद्देशावर कधीही अविश्वास दाखवू नका."
+      },
+      "hi": {
+        "meaning": "अहो, कितने शोक की बात है कि राज्य और सुख के लोभ से हम अपने ही स्वजनों को मारने के लिए तैयार होकर महापाप करने जा रहे हैं!",
+        "life_lesson": "अर्जुन यहाँ स्वयं पर ही गलत आरोप लगा रहे हैं कि वे 'राज्य के लालच' में युद्ध कर रहे हैं। सच तो यह था कि युद्ध टालने के लिए युधिष्ठिर ने केवल पांच गांव मांगे थे, जिसे दुर्योधन ने ठुकरा दिया था। जब मन में अत्यधिक आत्म-संदेह पैदा होता है, तो इंसान अपने ही नेक इरादों पर शक करने लगता है। क्षणिक घबराहट के कारण अपनी ईमानदार नीयत पर संदेह मत कीजिए।"
+      },
+      "audio": {
+        "en": "1_45_en.ogg",
+        "mr": "1_45_mr.ogg",
+        "hi": "1_45_hi.ogg"
+      }
+    },
+    {
+      "order_index": 46,
+      "chapter": 1,
+      "verse": 46,
+      "is_bundled": true,
+      "theme": "royal_crimson",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "यदि मामप्रतीकारमशस्त्रं शस्त्रपाणयः।\nधार्तराष्ट्रा रणे हन्युस्तन्मे क्षेमतरं भवेत्॥",
+      "en": {
+        "meaning": "Even if the sons of Dhritarashtra, weapons in hand, were to slay me in battle while I remain unarmed and unresisting, that would be far better for me.",
+        "life_lesson": "Arjuna reaches the peak of confusion here: he thinks surrendering unarmed to armed aggressors will bring him peace. In reality, abandoning your responsibility does not solve a crisis—it hands victory to cruelty and leaves innocent people unprotected. In daily life, avoiding a tough problem by giving up completely never brings real relief. Courage means staying present and fulfilling your duty even when the path feels overwhelming.",
+        "vocab": {
+          "word": "Unresisting",
+          "pronunciation": "uhn-rih-ZIS-ting",
+          "meaning_mr": "प्रतिकार न करणारा",
+          "meaning_hi": "बिना विरोध किए"
+        }
+      },
+      "mr": {
+        "meaning": "जर हातात शस्त्र घेतलेल्या धृतराष्ट्राच्या पुत्रांनी रणांगणात प्रतिकार न करणाऱ्या आणि निःशस्त्र असलेल्या मला मारून टाकले, तर ते माझ्यासाठी अधिक कल्याणकारक ठरेल.",
+        "life_lesson": "अर्जुनाचा गोंधळ येथे शिगेला पोहोचतो—त्याला वाटते की शस्त्र टाकून मार खाणे अधिक चांगले. प्रत्यक्षात जबाबदारी सोडून दिल्याने संकट सुटत नाही, तर अन्यायाचा विजय होतो आणि निरपराध लोक असुरक्षित राहतात. आयुष्यातही कठीण समस्येपुढे पूर्णपणे शरणागती पत्करल्याने खरी शांतता मिळत नाही. परिस्थिती कितीही कठीण वाटली तरी डगमगता आपले कर्तव्य निभावणे हेच खरे धैर्य आहे."
+      },
+      "hi": {
+        "meaning": "यदि शस्त्रधारी धृतराष्ट्र के पुत्र रणभूमि में प्रतिकार न करने वाले और निःशस्त्र मुझको मार भी डालें, तो वह मेरे लिए अधिक कल्याणकारी होगा।",
+        "life_lesson": "यहाँ अर्जुन का भ्रम चरम पर पहुँच जाता है—उन्हें लगता है कि बिना विरोध किए हथियार डाल देना बेहतर है। वास्तव में जिम्मेदारी छोड़ देने से संकट हल नहीं होता, बल्कि अन्याय का हौसला बढ़ता है और निर्दोष लोग असहाय हो जाते हैं। जीवन में भी कठिन समस्या से हार मानकर पीछे हट जाने से सच्ची शांति नहीं मिलती। परिस्थिति कितनी भी चुनौतीपूर्ण हो, डटे रहकर कर्तव्य निभाना ही सच्चा साहस है।"
+      },
+      "audio": {
+        "en": "1_46_en.ogg",
+        "mr": "1_46_mr.ogg",
+        "hi": "1_46_hi.ogg"
+      }
+    },
+    {
+      "order_index": 47,
+      "chapter": 1,
+      "verse": 47,
+      "is_bundled": true,
+      "theme": "chariot_gold",
+      "chapter_title": {
+        "en": "Chapter 1 • Arjuna's Dilemma",
+        "mr": "अध्याय १ • अर्जुन विषाद योग",
+        "hi": "अध्याय १ • अर्जुन विषाद योग"
+      },
+      "sanskrit": "सञ्जय उवाच।\nएवमुक्त्वार्जुनः सङ्ख्ये रथोपस्थ उपाविशत्।\nविसृज्य सशरं चापं शोकसंविग्नमानसः॥",
+      "en": {
+        "meaning": "Sanjaya said: Having spoken thus on the battlefield, Arjuna cast aside his bow and arrows and sank down onto the seat of his chariot, his mind overwhelmed with grief.",
+        "life_lesson": "Chapter 1 ends at Arjuna's lowest point: the world's greatest archer drops his bow and sits down in grief. Yet notice one crucial detail—he does not run away from the chariot; he stays seated right beside Krishna, ready to listen. That is why the Bhagavad Gita begins here! When life knocks you down and you feel completely stuck, do not run away in shame. Sit down honestly, admit you need guidance, and open your mind to wisdom—your greatest breakthrough starts right after your hardest breakdown.",
+        "vocab": {
+          "word": "Breakthrough",
+          "pronunciation": "BRAYK-throo",
+          "meaning_mr": "मोठे यश / नवी दिशा",
+          "meaning_hi": "बड़ी सफलता / नई दिशा"
+        }
+      },
+      "mr": {
+        "meaning": "संजय म्हणतात: रणांगणात असे बोलून, शोकाने व्याकुळ झालेल्या मनाने अर्जुनाने बाणांसह आपले धनुष्य बाजूला टाकले आणि तो रथाच्या बैठकीवर खाली बसला.",
+        "life_lesson": "अध्याय पहिला अर्जुनाच्या सर्वात निराश अवस्थेत संपतो—जगातील सर्वश्रेष्ठ धनुर्धर आपले धनुष्य खाली ठेवून दुःखाने बसतो. पण एक महत्त्वाची गोष्ट लक्षात घ्या—तो रथ सोडून पळून गेला नाही; तो श्रीकृष्णांच्या शेजारी बसून राहिला. म्हणूनच येथून भगवद्गीतेचा जन्म होतो! आयुष्यात जेव्हा आपण पूर्णपणे थकून जातो आणि मार्ग सुचत नाही, तेव्हा लाजून पळून जाऊ नका. शांतपणे बसा, मार्गदर्शनाची गरज स्वीकारा आणि मन खुले ठेवा—सर्वात कठीण वळणानंतरच आयुष्याची नवी सुरुवात होते."
+      },
+      "hi": {
+        "meaning": "संजय बोले: युद्धभूमि में ऐसा कहकर, शोक से व्याकुल मन वाले अर्जुन ने बाण सहित अपने धनुष को त्याग दिया और रथ के पिछले भाग में बैठ गए।",
+        "life_lesson": "पहला अध्याय अर्जुन की सबसे निराश अवस्था में समाप्त होता है—संसार का सर्वश्रेष्ठ धनुर्धर अपना धनुष रखकर शोक में बैठ जाता है। लेकिन एक बात पर ध्यान दीजिए—वे रथ छोड़कर भागे नहीं, बल्कि श्रीकृष्ण के पास ही बैठे रहे। यहीं से भगवद्गीता का उपदेश प्रारंभ होता है! जीवन में जब आप पूरी तरह टूट जाएं और कोई रास्ता न सूझे, तो घबराकर भागें नहीं। ईमानदारी से रुकें, सही मार्गदर्शन स्वीकार करें—सबसे कठिन मोड़ के बाद ही जीवन की सबसे बड़ी नई शुरुआत होती है।"
+      },
+      "audio": {
+        "en": "1_47_en.ogg",
+        "mr": "1_47_mr.ogg",
+        "hi": "1_47_hi.ogg"
+      }
+    }
+  ]
+}
